@@ -205,6 +205,7 @@ Influential work that uses code for rewards, static scenes, layouts, or one-off 
 - ![CVPR 2025](https://img.shields.io/badge/CVPR-2025-1f6feb?style=flat-square) **The Scene Language: Representing Scenes with Programs, Words, and Embeddings** (Yunzhi Zhang, Zizhang Li, Matt Zhou, Shangzhe Wu, Jiajun Wu) · [📄 Paper](https://arxiv.org/abs/2410.16770) · [💻 Code](https://github.com/zzyunzhi/scene-language)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **NEWTON: Agentic Planning for Physically Grounded Video Generation** (Yuxiang Feng, Juncheng Wang, Chao Xu, Yijie Qian, Huihan Wang, Wenlong Hou, Yang Liu, Baigui Sun, Yong Liu, Shujun Wang) · [📄 Paper](https://arxiv.org/abs/2605.18396)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **Code-based Image Generation: Benchmarking, Baselines, and Improved Rewards** (Nicole Wang, Zhanhao Liang, Xingjian Leng, Liang Zheng) · [📄 Paper](https://arxiv.org/abs/2612.02434)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **Code Any Shape: Feedforward 3D Program Generation from a Single Image** (Zehan Zheng, Wei Cao, Chenlong Wang, Xingrui Wang, Esther Xu Fei, Jianwen Xie, Yaoyao Liu, Jieneng Chen, Alan Yuille) · [📄 Paper](https://arxiv.org/abs/2612.11712)
 
 ## Related Awesome Lists
 
