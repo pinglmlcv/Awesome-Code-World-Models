@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Code World Models: executable programs as worlds">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-83-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-84-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Nov%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+* [2026.12] 🔥 New: [Code-As-Policy](https://arxiv.org/abs/2612.06940), a training-free framework in which coding MLLMs compile scene states and their transitions into executable drafts that guide image generation and editing, with an analysis of where current models fail and an extension to embodied video generation through programmatic trajectories distilled from robot videos.
 * [2026.12] 🔥 New: [CodeV](https://arxiv.org/abs/2612.07890), a framework in which hierarchical coding agents build verified spatiotemporal clay proxies for complex action, camera and scene-state constraints, and a proxy renderer trained across proxy granularities turns them into video, with CodeVid-Bench.
 * [2026.12] 🔥 New: [Seoul Drive Model](https://arxiv.org/abs/2612.11222), a programmable driving world model for Seoul in which an LLM agent turns what-if requests into executable programs in a city-scale traffic simulation, and a video generator renders the result on real streets from any vehicle.
 * [2026.12] 🔥 New: [DominoPlanner](https://arxiv.org/abs/2612.02403), a planner that composes physics and geometry code tools into verified plans, routes their computed results into frozen video generators, and learns when computation helps, with DominoChainBench for multistage causal chains.
@@ -69,6 +70,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 A program or physics simulator evolves the world state, and a video generator renders it.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Code-As-Policy Towards Agentic Generative Intelligence** (Chengzu Li, Shasha Li, Seokhwan Kim, Hejie Cui, Ziyu Guo, Ivan Vulić, Igor Shelvinskyi, Anna Korhonen, Sercan O Arik) · [📄 Paper](https://arxiv.org/abs/2612.06940) · `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **CodeV: Taming Video Generation via Agentic Coding** (Longbin Ji, Wenxue Li, Kaifei Wang, Yujia Zhang, Jiaqi Xu, Songlian Li, Xiaodi Li, Le Wang, Quande Liu, Xi Chen) · [📄 Paper](https://arxiv.org/abs/2612.07890) · `Agent`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds** (Hyunwook Choi, Jungho Lee, Hyunsung Kim, Dahyun Chung, Geon Yeong Park, Seungryong Kim, Jin-Hwa Kim, Dongyoon Han, Sangdoo Yun) · [📄 Paper](https://arxiv.org/abs/2612.11222) · `Agent`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **DominoPlanner: Making Physical Dynamics Programmable in Video Generation** (Jinfa Huang, Yusheng Xie, Yipeng Gao, Junze Sun, Tianyi Xiong, Chenxi Liu, Tan Wang, Quanzeng You, Mubarak Shah, Ali Thabet, Jiebo Luo) · [📄 Paper](https://arxiv.org/abs/2612.02403) · `Agent`
