@@ -214,6 +214,7 @@ Influential work that uses code for rewards, static scenes, layouts, or one-off 
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **Code Any Shape: Feedforward 3D Program Generation from a Single Image** (Zehan Zheng, Wei Cao, Chenlong Wang, Xingrui Wang, Esther Xu Fei, Jianwen Xie, Yaoyao Liu, Jieneng Chen, Alan Yuille) · [📄 Paper](https://arxiv.org/abs/2612.11712)
 - ![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-7b4fb3?style=flat-square) **HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation** (Hanlin Chen, Chung-Ching Lin, Yuyang Zhao, Dongyue Lu, Zhengyuan Yang, Xiaofei Wang, Kevin Lin, Zhendong Wang, Yu Yang, Lijuan Wang) · [📄 Paper](https://arxiv.org/abs/2612.11499)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **Code-Native Visual Intelligence** (Zechuan Zhang, Anmin Liu, Xinyu Zheng, Zongxin Yang, Yi Yang) · [📄 Paper](https://arxiv.org/abs/2612.14575)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **Code as Pixels: Language Model Programs for Better Image Diffusion** (Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong, Shihang Gui, Shitian Zhao, Vitor Guizilini, Chen Wei, Junjie Ye, Yue Wang) · [📄 Paper](https://arxiv.org/abs/2612.17346) · [💻 Code](https://github.com/Hongyang-Du/code_as_pixels)
 
 ## Related Awesome Lists
 
