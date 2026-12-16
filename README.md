@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Code World Models: executable programs as worlds">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-84-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-85-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Nov%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+* [2026.12] 🔥 New: [4DCodeArena](https://arxiv.org/abs/2612.22564), a benchmark of 158 image- and video-prefix tasks in which coding agents rebuild an observed scene as an editable Blender program and evolve it toward a new goal, scored separately on world construction and world transition, with contact-rich physical causality the hardest dimension for every system.
 * [2026.12] 🔥 New: [Code-As-Policy](https://arxiv.org/abs/2612.06940), a training-free framework in which coding MLLMs compile scene states and their transitions into executable drafts that guide image generation and editing, with an analysis of where current models fail and an extension to embodied video generation through programmatic trajectories distilled from robot videos.
 * [2026.12] 🔥 New: [CodeV](https://arxiv.org/abs/2612.07890), a framework in which hierarchical coding agents build verified spatiotemporal clay proxies for complex action, camera and scene-state constraints, and a proxy renderer trained across proxy granularities turns them into video, with CodeVid-Bench.
 * [2026.12] 🔥 New: [Seoul Drive Model](https://arxiv.org/abs/2612.11222), a programmable driving world model for Seoul in which an LLM agent turns what-if requests into executable programs in a city-scale traffic simulation, and a video generator renders the result on real streets from any vehicle.
@@ -100,6 +101,7 @@ A program or physics simulator evolves the world state, and a video generator re
 
 An agent recovers an executable simulation or program that explains an observed video.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling** (Zheng Jiang, Dongyu Chen, Rui Zhu, Yiming Chen, Houde Qian, Chaoyang Li, He Wang, Ling Li, Bo Peng, Yuxuan Liu, Lifeng Sun) · [📄 Paper](https://arxiv.org/abs/2612.22564) · `Agent` `Benchmark` `3D`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **CodeCap-Bench: Can Code Serve as a Good Video Caption?** (Jiafu Tang, Yifan Xu, Eric Tang, Junjie Zhao, Shipeng Luo, Te Sun, Haoxuan Hu, Yiyan Ji, Xinlong Chen, Zihao Wang, Yang Shi, Yuanxing Zhang, et al.) · [📄 Paper](https://arxiv.org/abs/2610.37341) · `Benchmark`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **4DCodeBench: Benchmarking Agents on Inverse Graphics of Dynamic Scenes** (Ruihong Shen, Žiga Kovačič, Peter Kulits, Xingrui Wang, Zizhang Li, Joshua B. Tenenbaum, Alan Yuille, Jieneng Chen, Jiajun Wu) · [📄 Paper](https://arxiv.org/abs/2610.03715) · [💻 Code](https://github.com/4DCodeBench/4DCodeBench) · `Benchmark` `3D`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Code as Worlds: Agentic Discovery of Executable World Representations for Physical Reasoning** (Hanyang Wang, Yimo Cai, Weiliang Chen, Jiawei Chi, Haowen Sun, Qiyu Dai, Yi-Hsin Hung, Xingzhuo Guo, Jinshan Ren, Runmao Yao, Ziwei Liu, Mingsheng Long, Yueqi Duan, Jun Gao, Jiangran Lyu, Fangfu Liu, Jialong Wu) · [📄 Paper](https://arxiv.org/abs/2608.27549) · `Agent` `RSI`
