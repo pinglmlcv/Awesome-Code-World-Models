@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Code World Models: executable programs as worlds">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-85-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-86-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Nov%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+* [2026.12] 🔥 New: [AuraWorld](https://arxiv.org/abs/2612.26709), an agent harness that builds an executable world from one reference image and places the video renderer inside the agents' feedback loop, training a world-specific adapter over rounds on agent-reviewed proxy-video pairs while each round's tasks target the renderer's diagnosed weaknesses.
 * [2026.12] 🔥 New: [4DCodeArena](https://arxiv.org/abs/2612.22564), a benchmark of 158 image- and video-prefix tasks in which coding agents rebuild an observed scene as an editable Blender program and evolve it toward a new goal, scored separately on world construction and world transition, with contact-rich physical causality the hardest dimension for every system.
 * [2026.12] 🔥 New: [Code-As-Policy](https://arxiv.org/abs/2612.06940), a training-free framework in which coding MLLMs compile scene states and their transitions into executable drafts that guide image generation and editing, with an analysis of where current models fail and an extension to embodied video generation through programmatic trajectories distilled from robot videos.
 * [2026.12] 🔥 New: [CodeV](https://arxiv.org/abs/2612.07890), a framework in which hierarchical coding agents build verified spatiotemporal clay proxies for complex action, camera and scene-state constraints, and a proxy renderer trained across proxy granularities turns them into video, with CodeVid-Bench.
@@ -71,6 +72,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 A program or physics simulator evolves the world state, and a video generator renders it.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **AuraWorld: An Agent Harness for Self-Evolving Code to World** (Yaqi Zhao, Zeyue Tian, Lin Wang, Mingzhe Zheng, Mengtian Li, Weijia Chen, Ziyu Wan, Qifeng Chen, Hongyu Liu) · [📄 Paper](https://arxiv.org/abs/2612.26709) · `Agent` `RSI`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Code-As-Policy Towards Agentic Generative Intelligence** (Chengzu Li, Shasha Li, Seokhwan Kim, Hejie Cui, Ziyu Guo, Ivan Vulić, Igor Shelvinskyi, Anna Korhonen, Sercan O Arik) · [📄 Paper](https://arxiv.org/abs/2612.06940) · `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **CodeV: Taming Video Generation via Agentic Coding** (Longbin Ji, Wenxue Li, Kaifei Wang, Yujia Zhang, Jiaqi Xu, Songlian Li, Xiaodi Li, Le Wang, Quande Liu, Xi Chen) · [📄 Paper](https://arxiv.org/abs/2612.07890) · `Agent`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds** (Hyunwook Choi, Jungho Lee, Hyunsung Kim, Dahyun Chung, Geon Yeong Park, Seungryong Kim, Jin-Hwa Kim, Dongyoon Han, Sangdoo Yun) · [📄 Paper](https://arxiv.org/abs/2612.11222) · `Agent`
@@ -217,6 +219,7 @@ Influential work that uses code for rewards, static scenes, layouts, or one-off 
 - ![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-7b4fb3?style=flat-square) **HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation** (Hanlin Chen, Chung-Ching Lin, Yuyang Zhao, Dongyue Lu, Zhengyuan Yang, Xiaofei Wang, Kevin Lin, Zhendong Wang, Yu Yang, Lijuan Wang) · [📄 Paper](https://arxiv.org/abs/2612.11499)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **Code-Native Visual Intelligence** (Zechuan Zhang, Anmin Liu, Xinyu Zheng, Zongxin Yang, Yi Yang) · [📄 Paper](https://arxiv.org/abs/2612.14575)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **Code as Pixels: Language Model Programs for Better Image Diffusion** (Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong, Shihang Gui, Shitian Zhao, Vitor Guizilini, Chen Wei, Junjie Ye, Yue Wang) · [📄 Paper](https://arxiv.org/abs/2612.17346) · [💻 Code](https://github.com/Hongyang-Du/code_as_pixels)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness** (Jiacheng Cui, Xinyue Bi, Jiacheng Liu, Xiaohan Zhao, Zhiqiang Shen) · [📄 Paper](https://arxiv.org/abs/2612.27210) · [💻 Code](https://github.com/Jiacheng8/CEVR)
 
 ## Related Awesome Lists
 
