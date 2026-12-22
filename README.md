@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Code World Models: executable programs as worlds">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-89-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-90-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Nov%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+* [2026.12] 🔥 New: [Code2Anything](https://arxiv.org/abs/2612.32888), a survey of how executable world models and agent harnesses co-evolve, grouping systems by what they revise (world model, policy, harness or the update procedure) and where they retain it, and proposing matched-budget comparisons of joint versus single-component revision.
 * [2026.12] 🔥 New: [Agentic Programming of Articulated Motion](https://arxiv.org/abs/2612.25288), an agent that writes a Blender motion program for the scene, an articulated actor and its motion from a photo, renders it to guide a video model, and edits the video by revising only the affected code across successive edits.
 * [2026.12] 🔥 New: [WorldMax](https://arxiv.org/abs/2612.25832), a multi-agent framework for long-form multi-shot video in which a persistent executable Three.js world carries scene state across cuts, coarse blockout proxies convey geometry and motion while references and text carry appearance and actions, and shot dependencies come from visible overlap in the shared world.
 * [2026.12] 🔥 New: [3DSceneBench](https://arxiv.org/abs/2612.25847), a benchmark of 49 whole rooms in which coding agents build one simulated MuJoCo world from posed pictures, and hidden object tests and multistage robot tasks compare its responses with a human-verified reference, showing that leading agents lose about half of their functionality on objects they never build.
@@ -204,6 +205,7 @@ Benchmarks for writing world models or simulators as code. Video-specific benchm
 
 ## 7. 📚 Surveys
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Code2Anything: Agent Harness and World Model Co-Evolution** (Ziyang Xu, Wei Wu, Zeyu Zhang, Ling Shao, Hao Tang) · [📄 Paper](https://arxiv.org/abs/2612.32888) · [💻 Code](https://github.com/AIGeeksGroup/Code2Anything) · `Agent` `RSI`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Agentic Environment Engineering for Large Language Models: A Survey of Environment Modeling, Synthesis, Evaluation, and Application** (Jiachun Li, Zhuoran Jin, Tianyi Men, Yupu Hao, Kejian Zhu, Lingshuai Wang, Dongqi Huang, Longxiang Wang, Shengjia Hua, Lu Wang, Jinshan Gao, Hongbang Yuan, et al.) · [📄 Paper](https://arxiv.org/abs/2606.12191)
 - ![ACL Findings 2025](https://img.shields.io/badge/ACL%20Findings-2025-2e8b57?style=flat-square) **LLMs as Planning Formalizers: A Survey for Leveraging Large Language Models to Construct Automated Planning Models** (Marcus Tantakoun, Xiaodan Zhu, Christian Muise) · [📄 Paper](https://arxiv.org/abs/2503.18971)
 - ![arXiv 2025](https://img.shields.io/badge/arXiv-2025-b31b1b?style=flat-square) **Exploring the Evolution of Physics Cognition in Video Generation: A Survey** (Minghui Lin, Xiang Wang, Yishan Wang, Shu Wang, Fengqi Dai, Pengxiang Ding, Cunxiang Wang, Zhengrong Zuo, Nong Sang, Siteng Huang, Donglin Wang) · [📄 Paper](https://arxiv.org/abs/2503.21765) · `Video`
@@ -227,6 +229,8 @@ Influential work that uses code for rewards, static scenes, layouts, or one-off 
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **Code as Pixels: Language Model Programs for Better Image Diffusion** (Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong, Shihang Gui, Shitian Zhao, Vitor Guizilini, Chen Wei, Junjie Ye, Yue Wang) · [📄 Paper](https://arxiv.org/abs/2612.17346) · [💻 Code](https://github.com/Hongyang-Du/code_as_pixels)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness** (Jiacheng Cui, Xinyue Bi, Jiacheng Liu, Xiaohan Zhao, Zhiqiang Shen) · [📄 Paper](https://arxiv.org/abs/2612.27210) · [💻 Code](https://github.com/Jiacheng8/CEVR)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **Look Before You Code: Visual Priors for Agentic Image Generation** (Jiahang Li, Jiang Lin, Weitao Chen, Duo Li, Zili Yi) · [📄 Paper](https://arxiv.org/abs/2612.32791)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **CoCo: Code as CoT for Text-to-Image Preview and Rare Concept Generation** (Haodong Li, Chunmei Qing, Huanyu Zhang, Dongzhi Jiang, Yihang Zou, Hongbo Peng, Dingming Li, Yuhong Dai, ZePeng Lin, Juanxi Tian, Yi Zhou, Siqi Dai, Jingwei Wu) · [📄 Paper](https://arxiv.org/abs/2603.08652) · [💻 Code](https://github.com/micky-li-hd/CoCo)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **GenClaw: Code-Driven Agentic Image Generation** (Junyan Ye, Jun He, Zilong Huang, Dongzhi Jiang, Xuan Yang, Rui Chen, Weijia Li) · [📄 Paper](https://arxiv.org/abs/2605.30248) · [💻 Code](https://github.com/yejy53/GenClaw)
 
 ## Related Awesome Lists
 
