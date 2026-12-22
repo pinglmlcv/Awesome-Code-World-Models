@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Code World Models: executable programs as worlds">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-90-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-98-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Nov%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,14 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+* [2026.12] 🔥 New: [CoDeR](https://arxiv.org/abs/2609.26458), code plans an explicit Three.js world that keeps evolving out of view while a video model renders its observations.
+* [2026.12] 🔥 New: [Programmable World Model](https://arxiv.org/abs/2609.10540), an agent writes entity states and transition rules that a lightweight engine executes, and state-augmented 3D boxes condition a video renderer.
+* [2026.12] 🔥 New: [Video2World](https://arxiv.org/abs/2610.04432), a benchmark of 222 instances in which coding agents rebuild robot and human videos as simulations, scored on geometric fidelity, dynamic fidelity and functional correctness.
+* [2026.12] 🔥 New: [PROWBench](https://arxiv.org/abs/2610.02205), a benchmark that logs program-specified world states and events as replayable records and checks whether video models render them.
+* [2026.12] 🔥 New: [Code2Worlds-2](https://arxiv.org/abs/2610.17651), compiles generated scenes into MuJoCo worlds and revises physical settings and dynamics from simulator feedback.
+* [2026.12] 🔥 New: [Code2Games](https://arxiv.org/abs/2610.05033), turns a game intent and a base world into a runnable Unreal Engine 5 project and repairs it from compiler, runtime and gameplay feedback.
+* [2026.12] 🔥 New: [WorldCoder-Bench](https://arxiv.org/abs/2606.01869), a benchmark of executable Three.js worlds whose runtime states and transitions are verified against hidden contracts.
+* [2026.12] 🔥 New: [Video Generation Meets Agent Harness](https://arxiv.org/abs/2610.40191), a survey of agentic video generation, agentic world modeling and recursive self-improvement through the agent harness.
 * [2026.12] 🔥 New: [Code2Anything](https://arxiv.org/abs/2612.32888), a survey of how executable world models and agent harnesses co-evolve, grouping systems by what they revise (world model, policy, harness or the update procedure) and where they retain it, and proposing matched-budget comparisons of joint versus single-component revision.
 * [2026.12] 🔥 New: [Agentic Programming of Articulated Motion](https://arxiv.org/abs/2612.25288), an agent that writes a Blender motion program for the scene, an articulated actor and its motion from a photo, renders it to guide a video model, and edits the video by revising only the affected code across successive edits.
 * [2026.12] 🔥 New: [WorldMax](https://arxiv.org/abs/2612.25832), a multi-agent framework for long-form multi-shot video in which a persistent executable Three.js world carries scene state across cuts, coarse blockout proxies convey geometry and motion while references and text carry appearance and actions, and shot dependencies come from visible overlap in the shared world.
@@ -76,6 +84,8 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 A program or physics simulator evolves the world state, and a video generator renders it.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Code Plans, Diffusion Renders: Open-Ended Generative World Modeling** (Zixun Fang, Yawen Shao, Kai Zhu, Jie Xiao, Shihan Chen, Yu Liu, Xueyang Fu, Yang Cao, Wei Zhai, Zheng-Jun Zha) · [📄 Paper](https://arxiv.org/abs/2609.26458) · `Agent` `3D`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Programmable World Model** (Zheng-Hui Huang, Guixu Lin, Jiacheng Lin, Yi-Chuan Huang, Ruihan Yu, Muyao Niu, Siqi Yang, Yu-Lun Liu, Yung-Yu Chuang, Kaipeng Zhang, Zhixiang Wang) · [📄 Paper](https://arxiv.org/abs/2609.10540) · `Agent`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Agentic Programming of Articulated Motion for Video Authoring and Editing** (Maxwell Jones, Ashley Hu, Ruslan Salakhutdinov, Jun-Yan Zhu, Fabian Caba Heilbron, Josef Sivic, Cusuh Ham, Bryan Russell) · [📄 Paper](https://arxiv.org/abs/2612.25288) · `Agent`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **WorldMax: Agentic Long Video Generation from a Code World** (Renhua Ding, Jingwen Zhang, Xiao Yang, Kun He, Zhengwei Fang, Kang Zhao) · [📄 Paper](https://arxiv.org/abs/2612.25832) · [💻 Code](https://github.com/jankinf/WorldMax) · `Agent`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **AuraWorld: An Agent Harness for Self-Evolving Code to World** (Yaqi Zhao, Zeyue Tian, Lin Wang, Mingzhe Zheng, Mengtian Li, Weijia Chen, Ziyu Wan, Qifeng Chen, Hongyu Liu) · [📄 Paper](https://arxiv.org/abs/2612.26709) · `Agent` `RSI`
@@ -109,6 +119,7 @@ A program or physics simulator evolves the world state, and a video generator re
 
 An agent recovers an executable simulation or program that explains an observed video.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Video2World: Benchmarking Coding Agents for Interactive World Modeling from Embodied Videos** (Jinzhou Tang, Zijun Zhang, Jing Yang, Yuchen Yan, Kun Zhou, Lingjun Mao, Ruobing Han, Jinglin Cao, Wenpeng Xu, Lukun He, Minghao Fu, Fan Feng, Biwei Huang) · [📄 Paper](https://arxiv.org/abs/2610.04432) · [💻 Code](https://github.com/AetherLabsAI/Video2World) · `Agent` `Benchmark` `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling** (Zheng Jiang, Dongyu Chen, Rui Zhu, Yiming Chen, Houde Qian, Chaoyang Li, He Wang, Ling Li, Bo Peng, Yuxuan Liu, Lifeng Sun) · [📄 Paper](https://arxiv.org/abs/2612.22564) · `Agent` `Benchmark` `3D`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **CodeCap-Bench: Can Code Serve as a Good Video Caption?** (Jiafu Tang, Yifan Xu, Eric Tang, Junjie Zhao, Shipeng Luo, Te Sun, Haoxuan Hu, Yiyan Ji, Xinlong Chen, Zihao Wang, Yang Shi, Yuanxing Zhang, et al.) · [📄 Paper](https://arxiv.org/abs/2610.37341) · `Benchmark`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **4DCodeBench: Benchmarking Agents on Inverse Graphics of Dynamic Scenes** (Ruihong Shen, Žiga Kovačič, Peter Kulits, Xingrui Wang, Zizhang Li, Joshua B. Tenenbaum, Alan Yuille, Jieneng Chen, Jiajun Wu) · [📄 Paper](https://arxiv.org/abs/2610.03715) · [💻 Code](https://github.com/4DCodeBench/4DCodeBench) · `Benchmark` `3D`
@@ -135,6 +146,7 @@ An agent writes animation or scene code whose execution produces the video.
 
 Simulators or executable checks evaluate the physical consistency of generated video.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **PROWBench: Do Video Models Render What the Program Specifies?** (Zheng-Hui Huang, Guixu Lin, Yu-Ju Tsai, Jian-Kai Zhu, Fengbo Lan, Yu-Lun Liu, Yung-Yu Chuang, Kaipeng Zhang, Zhixiang Wang) · [📄 Paper](https://arxiv.org/abs/2610.02205) · `Benchmark`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **RigidBench: Evaluating Rigid-Body Physics in Video Generation Models** (Swarnim Jain, Shangzhe Wu) · [📄 Paper](https://arxiv.org/abs/2608.15555) · `Benchmark`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **GAUGE: A Measurement-Grounded Benchmark for Physical Fidelity in Simulation Engines and Video World Models** (Shuai Wang, Yaxin Feng, Xuekun Jiang, Shihan Tian, Ningyu Yan, Xing Shen, Chaoyang Lyu, Hui Wang, Yunsong Zhou, Hanqing Wang, Jiangmiao Pang, Yang Xiang, et al.) · [📄 Paper](https://arxiv.org/abs/2608.05948) · `Benchmark`
 
@@ -162,6 +174,7 @@ The model writes the transition function or domain model (Python, PDDL, probabil
 
 LLMs and agents write simulators, simulated tasks, and articulated assets whose dynamics are defined in code.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Code2Worlds-2: Physically Plausible Agent Harness for Embodied World Simulation** (Haoyu Zhang, Siming Li, Zeyu Zhang, Yi Zhang, Tat-Seng Chua, Hao Tang) · [📄 Paper](https://arxiv.org/abs/2610.17651) · [💻 Code](https://github.com/AIGeeksGroup/Code2Worlds-2) · `Agent` `3D` `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **NeoWorld-3: From Pixels to Code-Defined Physical Worlds** (Eachen Soong, Zijian Niu, Haoran Xu, Yihong Dong, Yunbo Wang, Xiaokang Yang) · [📄 Paper](https://arxiv.org/abs/2610.27690) · [💻 Code](https://github.com/NeoWorldProject/NeoWorldStudio) · `3D` `RSI` `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **ChronoAgentic: A Code-based Multi-Agent World Simulator for Physically Grounded Simulation Construction** (Hongyu Wang, Jingquan Wang, Ashvin Anilkumar, Bocheng Zou, Radu Serban, Dan Negrut) · [📄 Paper](https://arxiv.org/abs/2605.14398) · `Agent`
 - ![ICML 2025](https://img.shields.io/badge/ICML-2025-7b4fb3?style=flat-square) **Video2Policy: Scaling up Manipulation Tasks in Simulation through Internet Videos** (Weirui Ye, Fangchen Liu, Zheng Ding, Yang Gao, Oleh Rybkin, Pieter Abbeel) · [📄 Paper](https://arxiv.org/abs/2502.09886) · `Video`
@@ -176,6 +189,7 @@ LLMs and agents write simulators, simulated tasks, and articulated assets whose 
 
 Dynamic scenes whose motion and physics are specified as programs.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Code2Games: Enabling Coding Agents for Gaming World Generation** (Wei Wu, Ziyang Xu, Zeyu Zhang, Yang Zhao, Hao Tang) · [📄 Paper](https://arxiv.org/abs/2610.05033) · [💻 Code](https://github.com/AIGeeksGroup/Code2Games) · `Agent` `3D`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **SimWorlds: A Multi-Agent System for Dynamic 3D Scene Creation** (Chunjiang Liu, Xiaoyuan Wang, Haoyu Chen, Yizhou Zhao, Ming-Hsuan Yang, László A. Jeni) · [📄 Paper](https://arxiv.org/abs/2607.01766) · `Agent`
 - ![ICML 2026](https://img.shields.io/badge/ICML-2026-7b4fb3?style=flat-square) 🔥 **Code2Worlds: Empowering Coding LLMs for 4D World Generation** (Yi Zhang, Yunshuang Wang, Zeyu Zhang, Hao Tang) · [📄 Paper](https://arxiv.org/abs/2602.11757) · `Video`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Training and Benchmarking Code Generation for Physics-Inspired Animations** (Yanan Wang, Renxi Wang, Yongxin Wang, Xuezhi Liang, Fajri Koto, Timothy Baldwin, Xiaodan Liang, Haonan Li) · [📄 Paper](https://arxiv.org/abs/2602.10840) · `Benchmark` `Video`
@@ -195,6 +209,7 @@ Agents that iteratively rewrite their own world or environment code from executi
 
 Benchmarks for writing world models or simulators as code. Video-specific benchmarks are kept under Section 1.
 
+- ![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-7b4fb3?style=flat-square) 🔥 **WorldCoder-Bench: Benchmarking Physically Grounded 3D World Synthesis** (Shuo Lu, Yinuo Xu, Kecheng Yu, Siru Jiang, Yongcan Yu, Yubin Wang, Haitao Yang, Yuxiang Zhang, Bin Wang, Ran He, Jian Liang) · [📄 Paper](https://arxiv.org/abs/2606.01869) · [💻 Code](https://anonymous.4open.science/r/WorldCoder-Bench/) · `Benchmark` `3D`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **3DSceneBench: Can Coding Agents Build Functional and Versatile 3D Worlds?** (Yani Zhang, Xinyu Wang, Hanwei Wu, Jindu Wang, Evan Sun, Wenkai Li, Siyuan Luo, Xinyuan Fu, Zonglin Di, Yiyou Sun, Yi Zhu) · [📄 Paper](https://arxiv.org/abs/2612.25847) · [💻 Code](https://github.com/PranaLabs/3DSceneBench) · `3D` `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **WorldSolver: Can LLM Agents Simulate the Physical Dynamics via Solver Generation?** (Siru Jiang, Yongzhe Lyu, Shuo Lu, Yubin Wang, Yuxiang Zhang, Yue Liao, Bin Wang, Jian Liang, Tieniu Tan) · [📄 Paper](https://arxiv.org/abs/2610.08720) · [💻 Code](https://github.com/sirujiang/WorldSolver)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **PhysCodeBench: Benchmarking Physics-Aware Symbolic Simulation of 3D Scenes via Self-Corrective Multi-Agent Refinement** (Tianyidan Xie, Peiyu Wang, Hu Jiaxin, Yuyi Qian, Yuxuan Wang, Shenyi Wang, Rui Ma, Yanlun Peng, Lanjun Wang, Ying Tai, Jian Yang, Zili Yi) · [📄 Paper](https://arxiv.org/abs/2604.23580) · `3D`
@@ -205,6 +220,7 @@ Benchmarks for writing world models or simulators as code. Video-specific benchm
 
 ## 7. 📚 Surveys
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Video Generation Meets Agent Harness: Agentic Video Generation, Agentic World Modeling and Recursive Self-Improvement** (Liaoyuan Fan, Yuhao Zheng, Dongxing Mao, Hangyu Ran, Siyuan Hu, Weijia Mao, Rui Zhao, Weijia Wu, Guian Fang, Yanzhe Chen, Zeyu Zhu, Yuxin Jiang, et al.) · [📄 Paper](https://arxiv.org/abs/2610.40191) · `Video` `Agent` `RSI`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Code2Anything: Agent Harness and World Model Co-Evolution** (Ziyang Xu, Wei Wu, Zeyu Zhang, Ling Shao, Hao Tang) · [📄 Paper](https://arxiv.org/abs/2612.32888) · [💻 Code](https://github.com/AIGeeksGroup/Code2Anything) · `Agent` `RSI`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Agentic Environment Engineering for Large Language Models: A Survey of Environment Modeling, Synthesis, Evaluation, and Application** (Jiachun Li, Zhuoran Jin, Tianyi Men, Yupu Hao, Kejian Zhu, Lingshuai Wang, Dongqi Huang, Longxiang Wang, Shengjia Hua, Lu Wang, Jinshan Gao, Hongbang Yuan, et al.) · [📄 Paper](https://arxiv.org/abs/2606.12191)
 - ![ACL Findings 2025](https://img.shields.io/badge/ACL%20Findings-2025-2e8b57?style=flat-square) **LLMs as Planning Formalizers: A Survey for Leveraging Large Language Models to Construct Automated Planning Models** (Marcus Tantakoun, Xiaodan Zhu, Christian Muise) · [📄 Paper](https://arxiv.org/abs/2503.18971)
