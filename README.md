@@ -226,6 +226,7 @@ Influential work that uses code for rewards, static scenes, layouts, or one-off 
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **Code-Native Visual Intelligence** (Zechuan Zhang, Anmin Liu, Xinyu Zheng, Zongxin Yang, Yi Yang) · [📄 Paper](https://arxiv.org/abs/2612.14575)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **Code as Pixels: Language Model Programs for Better Image Diffusion** (Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong, Shihang Gui, Shitian Zhao, Vitor Guizilini, Chen Wei, Junjie Ye, Yue Wang) · [📄 Paper](https://arxiv.org/abs/2612.17346) · [💻 Code](https://github.com/Hongyang-Du/code_as_pixels)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness** (Jiacheng Cui, Xinyue Bi, Jiacheng Liu, Xiaohan Zhao, Zhiqiang Shen) · [📄 Paper](https://arxiv.org/abs/2612.27210) · [💻 Code](https://github.com/Jiacheng8/CEVR)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **Look Before You Code: Visual Priors for Agentic Image Generation** (Jiahang Li, Jiang Lin, Weitao Chen, Duo Li, Zili Yi) · [📄 Paper](https://arxiv.org/abs/2612.32791)
 
 ## Related Awesome Lists
 
