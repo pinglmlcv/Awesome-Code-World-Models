@@ -3,8 +3,8 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Code World Models: executable programs as worlds">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-106-2f6db5.svg)](#content)
-[![Last Update](https://img.shields.io/badge/last%20update-Nov%202026-2e8b57.svg)](#)
+[![Papers](https://img.shields.io/badge/papers-112-2f6db5.svg)](#content)
+[![Last Update](https://img.shields.io/badge/last%20update-Dec%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
 </div>
@@ -21,6 +21,12 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+* [2026.12] 🔥 New: [Being Before Seeing](https://arxiv.org/abs/2612.07009), a few-step renderer that keeps appearance memory on persistent geometric scaffolds, which coding agents can build among other sources.
+* [2026.12] 🔥 New: [BWM-Forge](https://arxiv.org/abs/2611.16221), generates controllable robot videos by having agents program the scene, robot and motion in Blender instead of predicting pixels end to end.
+* [2026.12] 🔥 New: [BoxWorld](https://arxiv.org/abs/2610.36371), a coding agent writes a world engine whose box-level state drives a streaming video generator, evaluated on the new PairedStateBench.
+* [2026.12] 🔥 New: [Streaming Code World Model](https://github.com/TingtingLiao/streaming-code-world-model), a causal four-step streaming version of Code World Model that renders each chunk from the live proxy.
+* [2026.12] 🔥 New: [Code Video Model](https://code-video-model.github.io/tech_report.pdf), a coding agent writes a Three.js previs program whose proxy video conditions a frozen video model only in early denoising steps.
+* [2026.12] 🔥 New: [VideoCoCo](https://arxiv.org/abs/2607.27380), uses executable Blender code as a chain of thought whose deterministic draft guides a video editor toward physically consistent results.
 * [2026.12] 🔥 New: [Code as Memory](https://arxiv.org/abs/2612.36366), a training-free loop in which a coding agent writes newly generated scene structure back into a Blender script that serves as KiB-scale world memory for long-horizon video generation.
 * [2026.12] 🔥 New: [MemoRenderer](https://arxiv.org/abs/2611.37359), a generative renderer for code-driven worlds that retrieves past appearance through engine-rendered geometric correspondences, evaluated on the new CodeMemBench.
 * [2026.12] 🔥 New: [Eidetic Code World Model](https://arxiv.org/abs/2611.28878), pairs an executable geometric proxy with a 3D Gaussian appearance memory so revisited regions keep their first-visit detail, evaluated on the new Expedition-33.
@@ -92,6 +98,12 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 A program or physics simulator evolves the world state, and a video generator renders it.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Being Before Seeing: Persistent Video Worlds on Geometric Scaffolds** (Yi-Hua Huang, Peter Hedman, Tuotuo Li, Ziyi Yang, Jan-Michael Frahm, Johannes Kopf, Xiaojuan Qi) · [📄 Paper](https://arxiv.org/abs/2612.07009) · `3D`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **BWM-Forge: Agentic World Programming for Embodied Intelligence** (Lanyun Zhu, Chenming Li, Jianhao Song, Xuanyi Liu, Zhixuan Xu, et al.) · [📄 Paper](https://arxiv.org/abs/2611.16221) · [💻 Code](https://github.com/Lcixs/BWM-Forge) · `Agent` `Embodied`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **BoxWorld: Let World Engines Control and Video Generators Render** (Zike Wu, Ahmed Hatem, Chintan Trivedi, Wallace Michel Pinto Lira, Xuebin Qin, Lele Wang, Renjie Liao) · [📄 Paper](https://arxiv.org/abs/2610.36371) · `Agent` `Benchmark`
+- ![Code Release 2026](https://img.shields.io/badge/Code%20Release-2026-b31b1b?style=flat-square) 🔥 **Streaming Code World Model** (Tingting Liao, Guangyi Liu) · [💻 Code](https://github.com/TingtingLiao/streaming-code-world-model)
+- ![Tech Report 2026](https://img.shields.io/badge/Tech%20Report-2026-b31b1b?style=flat-square) 🔥 **Code Video Model** (Zhiyang Liang, Jiawei Zhang, Guocheng Qian, Dongdong Chen, Ziyu Wan) · [📄 Paper](https://code-video-model.github.io/tech_report.pdf) · `Agent`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **VideoCoCo: Code-as-CoT for Physically-Consistent Video Generation via an Agentic Dual-Engine System** (Haodong Li, Tianfei Ren, Xiaoxiao Ma, Chunmei Qing, Zhen Fang, Sipeng He, Ziyu Guo, Haoyu Wu, Juanxi Tian, Yihang Zou, Ruichuan An, Dongzhi Jiang, et al.) · [📄 Paper](https://arxiv.org/abs/2607.27380) · [💻 Code](https://github.com/micky-li-hd/VideoCoCo) · `Agent` `Physics`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Code as Memory: Succinct World Modeling for Long-Horizon Video Generation** (Xinyi Chen, Hanxin Zhu, Zhibo Chen) · [📄 Paper](https://arxiv.org/abs/2612.36366) · `Agent` `3D`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory** (Ming Lin, Li Yin, Zehuan Huang, Yuzhen Wang, Yang-Tian Sun, Haoran Feng, Jianyi Zhang, Zhenghao Song, Hongxing Fan, Yan-Pei Cao, Lu Sheng) · [📄 Paper](https://arxiv.org/abs/2611.37359) · `Benchmark` `3D`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Eidetic Code World Model** (Wenqing Tian, Zijian Zhang, Qiang Liu, Liang Wang) · [📄 Paper](https://arxiv.org/abs/2611.28878) · `Benchmark` `3D`
