@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Code World Models: executable programs as worlds">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-137-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-147-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Dec%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+* [2026.12] 🔥 New: 10 more code world model papers added after cross-checking the field, including [Film World Model](https://arxiv.org/abs/2612.24488), [PhysCoder](https://arxiv.org/abs/2612.16566), [PrevisWorld](https://arxiv.org/abs/2612.02018), [DriveMirror](https://arxiv.org/abs/2612.29442) and [AutoSim](https://arxiv.org/abs/2612.11280).
 * [2026.12] 🔥 New: 11 more code world model papers added to Section 1.1, including [CSVR](https://arxiv.org/abs/2612.25010), [Program2Video](https://arxiv.org/abs/2612.13678), [DriveVerse](https://arxiv.org/abs/2612.17071), [PhysVideo](https://arxiv.org/abs/2612.03471) and [SolarRenderer](https://arxiv.org/abs/2610.28630).
 * [2026.12] 🔥 New: 14 code world model papers added to Section 1.1 after cross-checking the field, including [Just-in-Time Worlds](https://arxiv.org/abs/2612.22951), [Mundo](https://arxiv.org/abs/2611.37932), [CS:WM](https://arxiv.org/abs/2612.08155), [Simulator-as-Proxy World Model](https://arxiv.org/abs/2611.32786) and [State World Models](https://arxiv.org/abs/2610.26811).
 * [2026.12] 🔥 New: [Being Before Seeing](https://arxiv.org/abs/2612.07009), a few-step renderer that keeps appearance memory on persistent geometric scaffolds, which coding agents can build among other sources.
@@ -100,6 +101,9 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 A program or physics simulator evolves the world state, and a video generator renders it.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Film World Model: Films as Observations of Executable Worlds** (Jialong Zuo, Haotong Zuo, Yongtai Deng, Akide Liu, Ziyun Dai, Chen Li, Yujie Wei, Quanhao Li, Yuchen Zhong, Jiyuan Xia, Nong Sang, Chenwei Xie, et al.) · [📄 Paper](https://arxiv.org/abs/2612.24488) · `3D`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization** (Chenxing Jiang, Zihao Yang, Zhaohai Li, Xinyu Fang, Shifeng Liu, Songtao Jiang, Shuming Liu, Xin Zhou, Zongchuang Zhao, Zichao Nie, Sibo Song, Sirui Zhao, et al.) · [📄 Paper](https://arxiv.org/abs/2612.02018) · [💻 Code](https://github.com/PrevisWorld/PrevisWorld) · `Agent` · `Benchmark`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **ProxyGenBench: Benchmarking Proxy-Guided Video Generation** (Zhenchen Tang, Haolin Lu, Songlin Yang, Xiaotong Zhao, Ran Zhang, Bo Peng, Shuai Li, Haotian Fan, Haobin Zhong, Yanni Zhang, Songlian Li, Ning Zhang, et al.) · [📄 Paper](https://arxiv.org/abs/2611.34457) · [💻 Code](https://github.com/2kxx/ProxyGenBench) · `Benchmark`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **CSVR: Code as a World Simulator, Video Models as Real-Time Renderers** (Junhao Chen, Saining Zhang, Weiqing Xiao, Mingjin Chen, Yuanbo Lyu, Ke Gui, Henghaofan Zhang, Mingze Sun, Jiawei Weng, Renkai Luo, Rui Qian, Jiarui Guo, et al.) · [📄 Paper](https://arxiv.org/abs/2612.25010) · [💻 Code](https://github.com/yisuanwang/CSVR) · `Agent`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation** (Tianyi Yang, Chenjin Wang, Zexuan Wen, Tiangang Luo, Tianle Chen, Zihan Zhou, Jun Gao, Wenzheng Chen) · [📄 Paper](https://arxiv.org/abs/2612.17071) · `Agent` · `Benchmark`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation** (Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra, Jakub Fiser) · [📄 Paper](https://arxiv.org/abs/2612.13678) · `Agent`
@@ -172,6 +176,11 @@ A program or physics simulator evolves the world state, and a video generator re
 
 An agent recovers an executable simulation or program that explains an observed video.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language** (Xin Zhou, Zongchuang Zhao, Zhibo Yang, Zhaohai Li, Dingkang Liang, Xiang Bai) · [📄 Paper](https://arxiv.org/abs/2612.29442) · [💻 Code](https://github.com/H-EmbodVis/DriveMirror) · `Benchmark`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **PhysCoder: Monocular Video-to-Simulation via Agentic Algorithm Discovery** (David Fox, Kevin Qinghong Lin, Raul Santos-Rodriguez, Mauro Comi, Philip Torr, Mengyue Yang) · [📄 Paper](https://arxiv.org/abs/2612.16566) · [💻 Code](https://github.com/davidfox-66/PhysCoder) · `Agent` · `Physics`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Harness4D: Closed-Loop 4D Perception, Physical Verification, and Interaction-Specific Refinement for Agentic Monocular Real2Sim** (Hao Lou, Chengyu Zhang) · [📄 Paper](https://arxiv.org/abs/2612.08678) · `Agent` · `3D`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **PhysCodeGym: Benchmarking Coding Agents for Physically Verifiable 4D Reconstruction** (Shuai Shao, Jinchen He, Cunxin Fan, Zihan Guo, Shijian Wang, Qihan Ren, Kangning Zhang, Zunnan Xu, Haoyuan Li, Hao Wang, Jianghao Lin, Weiwen Liu, et al.) · [📄 Paper](https://arxiv.org/abs/2610.17288) · [💻 Code](https://github.com/ShaoShuai0605/PhysCodeGym) · `Benchmark` · `Physics`
+- ![FDG 2026](https://img.shields.io/badge/FDG-2026-2e8b57?style=flat-square) 🔥 **Finite Automata Extraction: Low-data World Model Learning as Programs from Gameplay Video** (Dave Goel, Matthew Guzdial, Anurag Sarkar) · [📄 Paper](https://arxiv.org/abs/2508.11836)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Video2World: Benchmarking Coding Agents for Interactive World Modeling from Embodied Videos** (Jinzhou Tang, Zijun Zhang, Jing Yang, Yuchen Yan, Kun Zhou, Lingjun Mao, Ruobing Han, Jinglin Cao, Wenpeng Xu, Lukun He, Minghao Fu, Fan Feng, Biwei Huang) · [📄 Paper](https://arxiv.org/abs/2610.04432) · [💻 Code](https://github.com/AetherLabsAI/Video2World) · `Agent` `Benchmark` `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling** (Zheng Jiang, Dongyu Chen, Rui Zhu, Yiming Chen, Houde Qian, Chaoyang Li, He Wang, Ling Li, Bo Peng, Yuxuan Liu, Lifeng Sun) · [📄 Paper](https://arxiv.org/abs/2612.22564) · `Agent` `Benchmark` `3D`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **CodeCap-Bench: Can Code Serve as a Good Video Caption?** (Jiafu Tang, Yifan Xu, Eric Tang, Junjie Zhao, Shipeng Luo, Te Sun, Haoxuan Hu, Yiyan Ji, Xinlong Chen, Zihao Wang, Yang Shi, Yuanxing Zhang, et al.) · [📄 Paper](https://arxiv.org/abs/2610.37341) · `Benchmark`
@@ -199,6 +208,7 @@ An agent writes animation or scene code whose execution produces the video.
 
 Simulators or executable checks evaluate the physical consistency of generated video.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **TrajPhysBench: Simulation-Grounded, Trajectory-Level Evaluation of Physical Realism in Video Generation** (Zerui Wang) · [📄 Paper](https://arxiv.org/abs/2612.06538) · `Benchmark` · `Physics`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **WorldDraft: If Code Builds the World, Can Video Models Just Render It?** (Zhiyu Hou, Wen-Jie Shu, Harold H. Chen, Weilin Ruan, Chenfei Liao, Liuzhou Zhang, Disen Lan, Xiaogang Xu, Qi Chen, Ser-Nam Lim) · [📄 Paper](https://arxiv.org/abs/2611.16217) · [💻 Code](https://github.com/KevinHuge/WorldDraft) · `Benchmark`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **PROWBench: Do Video Models Render What the Program Specifies?** (Zheng-Hui Huang, Guixu Lin, Yu-Ju Tsai, Jian-Kai Zhu, Fengbo Lan, Yu-Lun Liu, Yung-Yu Chuang, Kaipeng Zhang, Zhixiang Wang) · [📄 Paper](https://arxiv.org/abs/2610.02205) · `Benchmark`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **RigidBench: Evaluating Rigid-Body Physics in Video Generation Models** (Swarnim Jain, Shangzhe Wu) · [📄 Paper](https://arxiv.org/abs/2608.15555) · `Benchmark`
@@ -228,6 +238,7 @@ The model writes the transition function or domain model (Python, PDDL, probabil
 
 LLMs and agents write simulators, simulated tasks, and articulated assets whose dynamics are defined in code.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Programmatic Discovery of Physical Dynamics** (Dennis G. Wilson, Robert Tjarko Lange, Aravinth Kulanthaivelu, Stefania Druga) · [📄 Paper](https://arxiv.org/abs/2612.11280) · `Agent` · `Physics`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Code2Worlds-2: Physically Plausible Agent Harness for Embodied World Simulation** (Haoyu Zhang, Siming Li, Zeyu Zhang, Yi Zhang, Tat-Seng Chua, Hao Tang) · [📄 Paper](https://arxiv.org/abs/2610.17651) · [💻 Code](https://github.com/AIGeeksGroup/Code2Worlds-2) · `Agent` `3D` `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **NeoWorld-3: From Pixels to Code-Defined Physical Worlds** (Eachen Soong, Zijian Niu, Haoran Xu, Yihong Dong, Yunbo Wang, Xiaokang Yang) · [📄 Paper](https://arxiv.org/abs/2610.27690) · [💻 Code](https://github.com/NeoWorldProject/NeoWorldStudio) · `3D` `RSI` `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **ChronoAgentic: A Code-based Multi-Agent World Simulator for Physically Grounded Simulation Construction** (Hongyu Wang, Jingquan Wang, Ashvin Anilkumar, Bocheng Zou, Radu Serban, Dan Negrut) · [📄 Paper](https://arxiv.org/abs/2605.14398) · `Agent`
