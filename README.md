@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Code World Models: executable programs as worlds">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-98-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-101-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Nov%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,9 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+* [2026.12] 🔥 New: [Code as Memory](https://arxiv.org/abs/2612.36366), a training-free loop in which a coding agent writes newly generated scene structure back into a Blender script that serves as KiB-scale world memory for long-horizon video generation.
+* [2026.12] 🔥 New: [MemoRenderer](https://arxiv.org/abs/2611.37359), a generative renderer for code-driven worlds that retrieves past appearance through engine-rendered geometric correspondences, evaluated on the new CodeMemBench.
+* [2026.12] 🔥 New: [Eidetic Code World Model](https://arxiv.org/abs/2611.28878), pairs an executable geometric proxy with a 3D Gaussian appearance memory so revisited regions keep their first-visit detail, evaluated on the new Expedition-33.
 * [2026.12] 🔥 New: [CoDeR](https://arxiv.org/abs/2609.26458), code plans an explicit Three.js world that keeps evolving out of view while a video model renders its observations.
 * [2026.12] 🔥 New: [Programmable World Model](https://arxiv.org/abs/2609.10540), an agent writes entity states and transition rules that a lightweight engine executes, and state-augmented 3D boxes condition a video renderer.
 * [2026.12] 🔥 New: [Video2World](https://arxiv.org/abs/2610.04432), a benchmark of 222 instances in which coding agents rebuild robot and human videos as simulations, scored on geometric fidelity, dynamic fidelity and functional correctness.
@@ -84,6 +87,9 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 A program or physics simulator evolves the world state, and a video generator renders it.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Code as Memory: Succinct World Modeling for Long-Horizon Video Generation** (Xinyi Chen, Hanxin Zhu, Zhibo Chen) · [📄 Paper](https://arxiv.org/abs/2612.36366) · `Agent` `3D`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory** (Ming Lin, Li Yin, Zehuan Huang, Yuzhen Wang, Yang-Tian Sun, Haoran Feng, Jianyi Zhang, Zhenghao Song, Hongxing Fan, Yan-Pei Cao, Lu Sheng) · [📄 Paper](https://arxiv.org/abs/2611.37359) · `Benchmark` `3D`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Eidetic Code World Model** (Wenqing Tian, Zijian Zhang, Qiang Liu, Liang Wang) · [📄 Paper](https://arxiv.org/abs/2611.28878) · `Benchmark` `3D`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Code Plans, Diffusion Renders: Open-Ended Generative World Modeling** (Zixun Fang, Yawen Shao, Kai Zhu, Jie Xiao, Shihan Chen, Yu Liu, Xueyang Fu, Yang Cao, Wei Zhai, Zheng-Jun Zha) · [📄 Paper](https://arxiv.org/abs/2609.26458) · `Agent` `3D`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Programmable World Model** (Zheng-Hui Huang, Guixu Lin, Jiacheng Lin, Yi-Chuan Huang, Ruihan Yu, Muyao Niu, Siqi Yang, Yu-Lun Liu, Yung-Yu Chuang, Kaipeng Zhang, Zhixiang Wang) · [📄 Paper](https://arxiv.org/abs/2609.10540) · `Agent`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Agentic Programming of Articulated Motion for Video Authoring and Editing** (Maxwell Jones, Ashley Hu, Ruslan Salakhutdinov, Jun-Yan Zhu, Fabian Caba Heilbron, Josef Sivic, Cusuh Ham, Bryan Russell) · [📄 Paper](https://arxiv.org/abs/2612.25288) · `Agent`
