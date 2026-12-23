@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Code World Models: executable programs as worlds">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-112-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-126-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Dec%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+* [2026.12] 🔥 New: 14 code world model papers added to Section 1.1 after cross-checking the field, including [Just-in-Time Worlds](https://arxiv.org/abs/2612.22951), [Mundo](https://arxiv.org/abs/2611.37932), [CS:WM](https://arxiv.org/abs/2612.08155), [Simulator-as-Proxy World Model](https://arxiv.org/abs/2611.32786) and [State World Models](https://arxiv.org/abs/2610.26811).
 * [2026.12] 🔥 New: [Being Before Seeing](https://arxiv.org/abs/2612.07009), a few-step renderer that keeps appearance memory on persistent geometric scaffolds, which coding agents can build among other sources.
 * [2026.12] 🔥 New: [BWM-Forge](https://arxiv.org/abs/2611.16221), generates controllable robot videos by having agents program the scene, robot and motion in Blender instead of predicting pixels end to end.
 * [2026.12] 🔥 New: [BoxWorld](https://arxiv.org/abs/2610.36371), a coding agent writes a world engine whose box-level state drives a streaming video generator, evaluated on the new PairedStateBench.
@@ -98,6 +99,20 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 A program or physics simulator evolves the world state, and a video generator renders it.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Just-in-Time Worlds: An Agentic World Model That Grows Where You Go** (Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu, Kunhao Liu, Hao Chen, Mingyu Liu, Weijie Wang, Hua Geng, Duochao Shi, Liyang Li, Ying Shan, et al.) · [📄 Paper](https://arxiv.org/abs/2612.22951) · [💻 Code](https://github.com/TencentARC/JiT-World) · `Agent`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model** (Zezhi Liu, Hongjin Chen, Jingwen Sun, Shaojie Ren, Peiyan Tu, Chen Gao, Xin Jin, Zhibo Chen) · [📄 Paper](https://arxiv.org/abs/2612.10326) · [💻 Code](https://github.com/AricLau07/ST-CWM-A-Spatiotemporal-Code-World-Mode) · `Embodied`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **CS:WM: A Coactive Code World Model for Multi-Agent Environments** (Weiyu Ma, Zeyuan Gong, Xinyu Cui, Jian Zhao) · [📄 Paper](https://arxiv.org/abs/2612.08155) · `Agent`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory** (Min-Seop Kwak, Hyelin Nam, Yunhao Luo, Praveen Abbaraju, Subrata Kumar Kundu, Seungryong Kim, Jeong Joon Park) · [📄 Paper](https://arxiv.org/abs/2612.04169) · `Agent` `3D`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Mundo: Towards Customizable World Models** (Yihang Luo, Zunnan Xu, Shangchen Zhou, Yushi Lan, Kang Liao, Zerui Gong, Xiao-Ming Wu, Qingyi Tao, Zhonghua Wu, Bixuan Jin, Fei Wang, Zhi Hou, et al.) · [📄 Paper](https://arxiv.org/abs/2611.37932) · [💻 Code](https://github.com/Luo-Yihang/Mundo) · `Agent` `3D` `Physics`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Simulator-as-Proxy World Model for Robot Manipulation** (Tingting Liao, Mingjia Huo, Hao Li, Zhengzhong Liu, Eric P. Xing, Guangyi Liu) · [📄 Paper](https://arxiv.org/abs/2611.32786) · [💻 Code](https://github.com/TingtingLiao/SimPWM) · `Embodied`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **WorldRuler: Interactive World Modeling under Configurable Rules** (Mingliang Zhai, Chuanhao Li, Jiaming Tan, Zhen Li, Yuwei Wu, Yunde Jia, Zian Meng, Yuanyang Yin, Kaipeng Zhang) · [📄 Paper](https://arxiv.org/abs/2611.24869) · `Agent`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **CoCode-World: Shared 3D Proxy Representation for Multi-Player World Models** (Qirui Li, Xin Zhang, Yabo Chen, Jinkun Hao, Paul L. Rosin, Yu-Kun Lai, Haibin Huang, Yin Chen, Ran Yi, Chi Zhang) · [📄 Paper](https://arxiv.org/abs/2611.15602) · `3D`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Fight World Model: Customizable Combat through Visual Interaction Proxies** (Jiahua Li, Zixu John, Tom Zhong, Fuping Wu, Tianhao Xu, Ruicheng Zhang, Jun Zhou, Zunnan Xu) · [📄 Paper](https://arxiv.org/abs/2610.40607)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Wizard: Manipulate Any World in Real Time via Agentic Control** (Yuzhe Wu, Zijun Lin, Yeying Jin) · [📄 Paper](https://arxiv.org/abs/2610.40339) · `Agent`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **State World Models: Execute the Rules, Generate the Pixels** (Chan Yan Ki, Yanran Zhang, Wenzhao Zheng, Xiaofeng Wang, Zheng Zhu, Lei Chen, Jie Zhou, Jiwen Lu) · [📄 Paper](https://arxiv.org/abs/2610.26811) · [💻 Code](https://github.com/Zhangyr2022/StateWorldModel) · `Agent`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Mallea: Building, Steering, and Memorizing Worlds with Coding Agent** (Xuanyi Liu, Ruiqi Li, Siwei Ma) · [📄 Paper](https://arxiv.org/abs/2610.21283) · `Agent`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Oneira: From Open-Ended Generation to Open-World Interaction in Video World Models** (Xindi Yang, Baolu Li, Liam Lee, Zhenfei Yin, Songxin Zhang, Zhuoyang Song, Xu Jia, Jianfei Cai, Tien-Tsin Wong, Bingyi Jing, Mengyue Yang) · [📄 Paper](https://arxiv.org/abs/2610.01614) · `Agent`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **GameDirector: Decoupling Gameplay Logic from Rendering for Player-Configurable Game World Models** (Zijun Lin, Zhiyang Deng, Yuzhe Wu, Bihan Wen, Yeying Jin) · [📄 Paper](https://arxiv.org/abs/2609.25652) · `Agent`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Being Before Seeing: Persistent Video Worlds on Geometric Scaffolds** (Yi-Hua Huang, Peter Hedman, Tuotuo Li, Ziyi Yang, Jan-Michael Frahm, Johannes Kopf, Xiaojuan Qi) · [📄 Paper](https://arxiv.org/abs/2612.07009) · `3D`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **BWM-Forge: Agentic World Programming for Embodied Intelligence** (Lanyun Zhu, Chenming Li, Jianhao Song, Xuanyi Liu, Zhixuan Xu, et al.) · [📄 Paper](https://arxiv.org/abs/2611.16221) · [💻 Code](https://github.com/Lcixs/BWM-Forge) · `Agent` `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **BoxWorld: Let World Engines Control and Video Generators Render** (Zike Wu, Ahmed Hatem, Chintan Trivedi, Wallace Michel Pinto Lira, Xuebin Qin, Lele Wang, Renjie Liao) · [📄 Paper](https://arxiv.org/abs/2610.36371) · `Agent` `Benchmark`
