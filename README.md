@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Code World Models: executable programs as worlds">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-126-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-137-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Dec%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+* [2026.12] 🔥 New: 11 more code world model papers added to Section 1.1, including [CSVR](https://arxiv.org/abs/2612.25010), [Program2Video](https://arxiv.org/abs/2612.13678), [DriveVerse](https://arxiv.org/abs/2612.17071), [PhysVideo](https://arxiv.org/abs/2612.03471) and [SolarRenderer](https://arxiv.org/abs/2610.28630).
 * [2026.12] 🔥 New: 14 code world model papers added to Section 1.1 after cross-checking the field, including [Just-in-Time Worlds](https://arxiv.org/abs/2612.22951), [Mundo](https://arxiv.org/abs/2611.37932), [CS:WM](https://arxiv.org/abs/2612.08155), [Simulator-as-Proxy World Model](https://arxiv.org/abs/2611.32786) and [State World Models](https://arxiv.org/abs/2610.26811).
 * [2026.12] 🔥 New: [Being Before Seeing](https://arxiv.org/abs/2612.07009), a few-step renderer that keeps appearance memory on persistent geometric scaffolds, which coding agents can build among other sources.
 * [2026.12] 🔥 New: [BWM-Forge](https://arxiv.org/abs/2611.16221), generates controllable robot videos by having agents program the scene, robot and motion in Blender instead of predicting pixels end to end.
@@ -99,6 +100,17 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 A program or physics simulator evolves the world state, and a video generator renders it.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **CSVR: Code as a World Simulator, Video Models as Real-Time Renderers** (Junhao Chen, Saining Zhang, Weiqing Xiao, Mingjin Chen, Yuanbo Lyu, Ke Gui, Henghaofan Zhang, Mingze Sun, Jiawei Weng, Renkai Luo, Rui Qian, Jiarui Guo, et al.) · [📄 Paper](https://arxiv.org/abs/2612.25010) · [💻 Code](https://github.com/yisuanwang/CSVR) · `Agent`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation** (Tianyi Yang, Chenjin Wang, Zexuan Wen, Tiangang Luo, Tianle Chen, Zihan Zhou, Jun Gao, Wenzheng Chen) · [📄 Paper](https://arxiv.org/abs/2612.17071) · `Agent` · `Benchmark`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation** (Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra, Jakub Fiser) · [📄 Paper](https://arxiv.org/abs/2612.13678) · `Agent`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **InterPlay: Bridging Physical Simulation and Flexible Video Generation** (León Begiristain, Adam Kortylewski) · [📄 Paper](https://arxiv.org/abs/2612.05419) · `Physics`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics** (Xin Li, Yuchen Xie, Hao Jiang, Wei Chow, Jia-Wang Bian, Chau Yuen) · [📄 Paper](https://arxiv.org/abs/2612.03471) · [💻 Code](https://github.com/LiXin97/PhysVideo) · `Agent` · `Physics`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds** (Anbang Wang, Jiahao Lu, Yongsen Mao, Hongli Xu, Weilong Yan, Chunyu Zou, Siyu Hong, Zhiyuan Zhang, Jingwei Huang, Yuan Liu) · [📄 Paper](https://arxiv.org/abs/2611.41277) · `3D`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **CineCoder: Training Visual Coding Agents via Agentic RL for Consistent Multi-Shot Video Generation** (Zexuan Yan, Yue Ma, Linfeng Zhang) · [📄 Paper](https://arxiv.org/abs/2611.39699) · `Agent`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **PhysMend: Verification-Guided Program Refinement for Physics-Aware Video Generation** (Meilong Xu, Ziyi Zhao, Bhagyashree Puranik, Shayda Moezzi, Yixiao Zhang, Kushan Thakkar) · [📄 Paper](https://arxiv.org/abs/2611.32821) · `Physics`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Cinematize from Unreal: Agentic Choreography for Controllable World Simulation** (Zifan Song, Caihua Shan, Kaitao Song, Yifan Yang, Dongsheng Li, Cairong Zhao) · [📄 Paper](https://arxiv.org/abs/2610.38468) · `Agent`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **AnyGameRenderer: Entity-Consistent Generative Rendering Across Games and an Entity-Level Benchmark** (Ruicong Liu, Liangyang Ouyang, Fengbo Lan, Zhixiang Wang, Kaipeng Zhang) · [📄 Paper](https://arxiv.org/abs/2610.31466) · [💻 Code](https://github.com/AlayaLab/AnyGameRenderer) · `Benchmark`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **SolarRenderer: Few-Step Generative Reference Rendering** (Guian Fang, Shengju Qian, Dongyue Lu, Junchao Huang, Lutao Jiang, Xin Wang, Yiren Song, Li Jiang, Mike Zheng Shou) · [📄 Paper](https://arxiv.org/abs/2610.28630) · [💻 Code](https://github.com/Enderfga/SolarRenderer)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Just-in-Time Worlds: An Agentic World Model That Grows Where You Go** (Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu, Kunhao Liu, Hao Chen, Mingyu Liu, Weijie Wang, Hua Geng, Duochao Shi, Liyang Li, Ying Shan, et al.) · [📄 Paper](https://arxiv.org/abs/2612.22951) · [💻 Code](https://github.com/TencentARC/JiT-World) · `Agent`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model** (Zezhi Liu, Hongjin Chen, Jingwen Sun, Shaojie Ren, Peiyan Tu, Chen Gao, Xin Jin, Zhibo Chen) · [📄 Paper](https://arxiv.org/abs/2612.10326) · [💻 Code](https://github.com/AricLau07/ST-CWM-A-Spatiotemporal-Code-World-Mode) · `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **CS:WM: A Coactive Code World Model for Multi-Agent Environments** (Weiyu Ma, Zeyuan Gong, Xinyu Cui, Jian Zhao) · [📄 Paper](https://arxiv.org/abs/2612.08155) · `Agent`
