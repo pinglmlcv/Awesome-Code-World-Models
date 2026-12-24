@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Code World Models: executable programs as worlds">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-169-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-184-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Dec%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+* [2026.12] 🔥 New: 15 code world model papers added to Sections 1.2 and 2, including [PatchWorld](https://arxiv.org/abs/2605.30880), [Schema](https://arxiv.org/abs/2609.39140), [EMPIRIC](https://arxiv.org/abs/2609.35047), [Web World Models](https://arxiv.org/abs/2512.23676) and [VideoCoS](https://arxiv.org/abs/2611.35375).
 * [2026.12] 🔥 New: 6 papers in which agents rebuild videos as animated scene programs to edit, reconstruct or benchmark them, including [ProxyEditor](https://arxiv.org/abs/2612.10888), [MAVE](https://arxiv.org/abs/2611.22464), [CineRecon](https://arxiv.org/abs/2610.16577), [Film2World](https://arxiv.org/abs/2612.16144) and [VEDIT-Bench](https://arxiv.org/abs/2611.38660).
 * [2026.12] 🔥 New: [Video Editing is a Coding Problem](https://arxiv.org/abs/2612.39604), coding agents lift a video into a 3D scene program, edit and simulate it in code, and a video model renders the result.
 * [2026.12] 🔥 New: 15 code world model papers added to Sections 2 and 3, including [Twin](https://arxiv.org/abs/2608.14490), [Tycho](https://arxiv.org/abs/2607.28287), [OPINE-World](https://arxiv.org/abs/2607.01531), [Pinductor](https://arxiv.org/abs/2605.13740) and [Predictive Code Worlds](https://arxiv.org/abs/2611.36808).
@@ -170,6 +171,7 @@ A program or physics simulator evolves the world state, and a video generator re
 
 An agent recovers an executable simulation or program that explains an observed video.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **VideoCoS: When Do Executable World States Help Video Reasoning and Generation?** (Shoubin Yu, Daeun Lee, Zun Wang, Han Lin, Yue Zhang, Mohit Bansal) · [📄 Paper](https://arxiv.org/abs/2611.35375) · [💻 Code](https://github.com/Yui010206/VideoCoS-code) · `Agent`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning** (Yijiang Liu, Jie Fan, Takehiko Nagakura) · [📄 Paper](https://arxiv.org/abs/2612.16144) · `3D`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **AVCodeEdit: Benchmarking Coding Agents on Audio-Video Editing** (Zhenghan Chen, Zekai Shao, Leting Cheng, Xin Lin, Siming Chen) · [📄 Paper](https://arxiv.org/abs/2611.41298) · `Benchmark`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **VEDIT-Bench: A Unified Benchmark for Evaluating Coding Agents on Programmatic Video Editing from Undescribed Instructions** (Haoyu Yao, Chenguo Lin, Yike Xiang, Ruize Du, Fengyuan Ran, Qingmiao Hu, Xuesong Duan, Yadong Mu) · [📄 Paper](https://arxiv.org/abs/2611.38660) · `Benchmark`
@@ -217,6 +219,20 @@ Simulators or executable checks evaluate the physical consistency of generated v
 
 The model writes the transition function or domain model (Python, PDDL, probabilistic programs) and plans with it, or is trained to model program execution.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Schema: Discovering Unknown Environments via Agentic Program Induction** (Guanning Zeng, Jiani Wang, Wenjie Ma, Shaofeng Yin, Chenyang Wang, Shichen Liu, Angjoo Kanazawa, Wode Ni, Xiuyu Li, Andrea Zanette, Haiwen Feng) · [📄 Paper](https://arxiv.org/abs/2609.39140)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **EMPIRIC: Experiment-Driven Learning of Residual World Models for Robot Planning** (Yichao Liang, Amber Li, Dat Nguyen, Emily Bunnapradist, Michelangelo Naim, Sreela Kodali, Matteo Merler, Bowen Li, Kiran Gopinathan, Yiyun Liu, Nikhil Pimpalkhare, Joshua B. Tenenbaum, et al.) · [📄 Paper](https://arxiv.org/abs/2609.35047) · `Embodied` · `Physics`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **World-Time Compute with Verified Code World Models** (James Schwoebel, Ingrida Semenec, Jenia Rousseva, Marcos Ortiz, Collin Overbay, Christopher Klaus, Anderson Edmond, Manish Bhatt, Rome Thorstenson, Jessica Tsai, Martin G. Frasch) · [📄 Paper](https://arxiv.org/abs/2609.09163) · [💻 Code](https://github.com/quome-cloud/openworld)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **An Enclosed Mode Is a Gauge Choice: Topology Relative to Reach in Certified Code World Models** (Javier Aguilar Martín) · [📄 Paper](https://arxiv.org/abs/2608.28541) · [💻 Code](https://github.com/JaviMaligno/code-world-models)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **An Omitted Mode Is a Rare Rule: The Sampling-Verification Danger Law in Continuous Code World Models** (Javier Aguilar Martín) · [📄 Paper](https://arxiv.org/abs/2608.17956) · [💻 Code](https://github.com/JaviMaligno/code-world-models)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **PDDLCoder: Agentic PDDL Generation for LLM-Assisted Symbolic Planning** (Veit Laule, Jiangtao Shuai, Manfred Hauswirth, Sonja Schimmler) · [📄 Paper](https://arxiv.org/abs/2608.16637)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **AppDeltaWorld: Transition-Grounded Delta Code World Model for Mobile GUI Agents** (Weikai Xu, Yunren Feng, Haoxiang Lei, Kun Huang, Yuxuan Liu, Kang Zhao, Xiaolin Hu, Shuo Shang, Bo An) · [📄 Paper](https://arxiv.org/abs/2608.05891)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **When a Verified World Model Still Loses: Play-Adequacy vs Prediction-Accuracy in LLM-Synthesized Code World Models** (Javier Aguilar Martín) · [📄 Paper](https://arxiv.org/abs/2607.14169) · [💻 Code](https://github.com/JaviMaligno/code-world-models)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Mind-Studio: Executable World Models with Lookahead Evaluation for Partially Observable Games** (Yifei Dong, Mingen Zheng, Linquan Wu, Jeff Z. Pan, Jiaxin Bai) · [📄 Paper](https://arxiv.org/abs/2606.16070)
+- ![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-7b4fb3?style=flat-square) 🔥 **PO-PDDL: Learning Symbolic POMDPs from Visual Demonstrations for Robot Planning Under Uncertainty** (Wenjing Tang, Xuanjin Jin, Yuan Liu, Renming Huang, Cewu Lu, Panpan Cai) · [📄 Paper](https://arxiv.org/abs/2606.15654) · `Embodied` · `Video`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **PatchWorld: Gradient-Free Optimization of Executable World Models for Agent Environments** (Jiaxin Bai, Yue Guo, Yifei Dong, Jiaxuan Xiong, Tianshi Zheng, Yixia Li, Tianqing Fang, Yufei Li, Yisen Gao, Haoyu Huang, Zhongwei Xie, Hong Ting Tsang, et al.) · [📄 Paper](https://arxiv.org/abs/2605.30880) · [💻 Code](https://github.com/HKBU-KnowComp/PatchWorld)
+- ![ICML 2026](https://img.shields.io/badge/ICML-2026-7b4fb3?style=flat-square) 🔥 **Generative Visual Code Mobile World Models** (Woosung Koh, Sungjun Han, Segyu Lee, Se-Young Yun, Jamin Shin) · [📄 Paper](https://arxiv.org/abs/2602.01576) · [💻 Code](https://github.com/trillion-labs/gWorld)
+- ![arXiv 2025](https://img.shields.io/badge/arXiv-2025-b31b1b?style=flat-square) **Web World Models** (Jichen Feng, Yifan Zhang, Chenggong Zhang, Yifu Lu, Shilong Liu, Mengdi Wang) · [📄 Paper](https://arxiv.org/abs/2512.23676) · [💻 Code](https://github.com/Princeton-AI2-Lab/Web-World-Models)
+- ![ICML Workshop 2019](https://img.shields.io/badge/ICML%20Workshop-2019-6a737d?style=flat-square) **World Programs for Model-Based Learning and Planning in Compositional State and Action Spaces** (Marwin H. S. Segler) · [📄 Paper](https://arxiv.org/abs/1912.13007)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents** (Ge Wang, Zhixin Mai, Zheng Sun, Mingkai Jia, Ziyue Zhu, Zhen Li) · [📄 Paper](https://arxiv.org/abs/2611.36808) · `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **From Watching to Playing: Auto-Playing Video Games with a Self-Constructed Code World Model** (Yao Tong, Jiaxin Qi, Yan Cui, Yuhua Zheng, Jianqiang Huang) · [📄 Paper](https://arxiv.org/abs/2611.35702) · `Video`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **CodeWAM: A Code World Action Model for End-to-End Autonomous Driving** (Zhisheng Chen, Jinpeng Wang, Beicheng Lou, Zhengwei Xie, Hao Wu, Rui Qian, Kun Wang, Vivian W. H. Wong) · [📄 Paper](https://arxiv.org/abs/2611.32483) · `Embodied`
@@ -328,6 +344,7 @@ Influential work that uses code for rewards, static scenes, layouts, or one-off 
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **CoCo: Code as CoT for Text-to-Image Preview and Rare Concept Generation** (Haodong Li, Chunmei Qing, Huanyu Zhang, Dongzhi Jiang, Yihang Zou, Hongbo Peng, Dingming Li, Yuhong Dai, ZePeng Lin, Juanxi Tian, Yi Zhou, Siqi Dai, Jingwei Wu) · [📄 Paper](https://arxiv.org/abs/2603.08652) · [💻 Code](https://github.com/micky-li-hd/CoCo)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **GenClaw: Code-Driven Agentic Image Generation** (Junyan Ye, Jun He, Zilong Huang, Dongzhi Jiang, Xuan Yang, Rui Chen, Weijia Li) · [📄 Paper](https://arxiv.org/abs/2605.30248) · [💻 Code](https://github.com/yejy53/GenClaw)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **Code2Object: Benchmarking and Harnessing Agentic 3D Code Generation** (Qinfeng Xiao, Chenhan Jiang, Wenyi Li, Xinyuan Zhang, Bo Yang, Kit-lun Yick, Yirui Guan, Lifu Wang, Xiaoxue Chen, Song Tang, Jiaxin Lin, Rui Chen) · [📄 Paper](https://arxiv.org/abs/2612.39734)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines** (Chentao Cao, Zhanke Zhou, Sangni Duan, Bo Han, Hang Li) · [📄 Paper](https://arxiv.org/abs/2611.11344) · [💻 Code](https://github.com/tmlr-group/Spatial-Harness)
 
 ## Related Awesome Lists
 
