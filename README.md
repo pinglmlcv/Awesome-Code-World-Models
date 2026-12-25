@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Code World Models: executable programs as worlds">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-190-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-203-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Dec%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+* [2026.12] 🔥 New: 13 code world model papers added, mostly to Section 3, including [Gym-Anything for Robotics](https://arxiv.org/abs/2610.40565), [RoboCodeVerse](https://arxiv.org/abs/2612.10470), [DemoFoundry](https://arxiv.org/abs/2611.34671), [Real2Gym](https://arxiv.org/abs/2609.37089) and [FactorSim](https://arxiv.org/abs/2409.17652).
 * [2026.12] 🔥 New: 5 more code world model papers from the World2Code references, including [WorldScape 3.0](https://arxiv.org/abs/2612.15307), [Vidu S3](https://arxiv.org/abs/2612.05429), [Asset4D-Bench](https://arxiv.org/abs/2611.33728), [RIFT](https://arxiv.org/abs/2611.41314) and [NeoWorld-Pro](https://arxiv.org/abs/2608.24212).
 * [2026.12] 🔥 New: [World2Code](https://arxiv.org/abs/2612.41084), recovers an executable code world from a real or generated video, lets video models generate events from coarse proxies, and feeds the generated video back into inverse modeling.
 * [2026.12] 🔥 New: 15 code world model papers added to Sections 1.2 and 2, including [PatchWorld](https://arxiv.org/abs/2605.30880), [Schema](https://arxiv.org/abs/2609.39140), [EMPIRIC](https://arxiv.org/abs/2609.35047), [Web World Models](https://arxiv.org/abs/2512.23676) and [VideoCoS](https://arxiv.org/abs/2611.35375).
@@ -96,6 +97,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 A program or physics simulator evolves the world state, and a video generator renders it.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering** (Ruixiang Wang, Xinyue Yao, Xuanning Zhou, Yueci Deng, Yongyi Su, Kui Jia) · [📄 Paper](https://arxiv.org/abs/2611.34671) · [💻 Code](https://github.com/RobbinW/DemoFoundry) · `Agent` · `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction** (Jianjie Fang, Xin Zhang, Peizhi Tang, Zhiheng Zheng, Zhaolu Wang, Ziyou Wang, Liangwei Qin, Lizhi Sun, Rongze Tang, Yuhao Shi, Jiacheng Xu, Xuyuan Liu, et al.) · [📄 Paper](https://arxiv.org/abs/2612.15307) · `Agent` · `3D`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming** (Jintao Zhang, Kai Jiang, Jintao Chen, Deyuan Liu, Yaole Wang, Xu Wang, Jungang Li, Zinan Guo, Qi Jia, Kunyan Dai, Xiaohang Wang, Yangshuai Liu, et al.) · [📄 Paper](https://arxiv.org/abs/2612.05429) · [💻 Code](https://github.com/shengshu-ai/Vidu-S3) · `Agent`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies** (Yuanhong Zheng) · [📄 Paper](https://arxiv.org/abs/2612.10888) · [💻 Code](https://github.com/Yuanhong-Zheng/proxyeditor) · `Agent` · `Physics`
@@ -175,6 +177,8 @@ A program or physics simulator evolves the world state, and a video generator re
 
 An agent recovers an executable simulation or program that explains an observed video.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **WorldMirror: Agentic Real-to-Sim Generation of Interactive Worlds from In-the-Wild Robot Demonstrations** (Tianling Xu, Weijie Wan, Honghao Su, Kailun Su, Junyuan Tang, Huichi Zhou, Haozheng Zhang, Qi Xiong, Ping Luo, Wenbo Ding, Tianxing Chen, Yue Chen) · [📄 Paper](https://arxiv.org/abs/2610.31834) · `Embodied`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Real2Gym: Building Gyms from Videos, Bringing Skills to Robots** (Kerui Ren, Yingxiang Xu, Kaiwen Song, Linning Xu, Mu Huang, Bo Dai, Mulin Yu, Tao Lu) · [📄 Paper](https://arxiv.org/abs/2609.37089) · [💻 Code](https://github.com/real2gym/R2G_Agent) · `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Asset4D-Bench: Benchmarking Coding Agents for Editable 3D and 4D Reconstruction** (Chengyi Sun, Deyuan Liu, Lei Zhao, Jungang Li, Qi Jia) · [📄 Paper](https://arxiv.org/abs/2611.33728) · `Benchmark`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **World2Code: Rethinking the Role of Video Diffusion in Code World Models** (Xuechen Wang, Yangguang Zhang, Yanming Yang, Bingshan Hu, Wenguan Wang, Weiwei Xu, Chi Zhang) · [📄 Paper](https://arxiv.org/abs/2612.41084) · `Agent` · `Physics`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **VideoCoS: When Do Executable World States Help Video Reasoning and Generation?** (Shoubin Yu, Daeun Lee, Zun Wang, Han Lin, Yue Zhang, Mohit Bansal) · [📄 Paper](https://arxiv.org/abs/2611.35375) · [💻 Code](https://github.com/Yui010206/VideoCoS-code) · `Agent`
@@ -273,6 +277,16 @@ The model writes the transition function or domain model (Python, PDDL, probabil
 
 LLMs and agents write simulators, simulated tasks, and articulated assets whose dynamics are defined in code.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation** (Ziyao Zeng, Xinlei Yu, Yipeng Gao, Zeqing Wang, Xiatao Sun, Hao Wang, Shenyuan Gao, Ziyu Guo, Yuan Tian, Zihan Wang, Fengyu Yang, Renrui Zhang, et al.) · [📄 Paper](https://arxiv.org/abs/2612.10470) · [💻 Code](https://github.com/Adonis-galaxy/RoboCodeVerse) · `Embodied`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Lab2Sim: Agentic Generation of Interactive Laboratory Equipment from Operation Videos** (Yuxin Lin, Pei Ren, Yirong Yang, Xuxin Lv, Xingchuang Liao, Diyuan Hou, Jiale He, Zhengping Che, Yongfei Zhang, Wenjun Wu, Zhaoxin Fan) · [📄 Paper](https://arxiv.org/abs/2611.33705) · `Embodied` · `Video`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **EmbodiedStudio: A Task-Driven Simulation Generation Platform for Embodied Learning and Evaluation** (Yang Zhao, Xubo Yang) · [📄 Paper](https://arxiv.org/abs/2611.32534) · [💻 Code](https://github.com/Runder-sun/EmbodiedStudio) · `Embodied`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **CodeHOI: Code with Agents for Physically Plausible 4D Hand-Object Interaction** (Seonghwan Park, Inho Chang, Min-Gyu Park) · [📄 Paper](https://arxiv.org/abs/2611.31976) · `Agent` · `Physics`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Gym-Anything for Robotics: Scaling Physical Simulations with Digital Agents** (Pranjal Aggarwal, Sean Welleck) · [📄 Paper](https://arxiv.org/abs/2610.40565) · [💻 Code](https://github.com/gym-anything/robotics) · `Embodied`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **USDCraft: Geometrically Grounded Programmatic Modeling of Articulated 3D Assets for Simulation** (Chuanrui Zhang, Zaijia Yang, Duomin Wang, Lu Shi, Daquan Zhou, Ruihua Zhang, Ziwei Wang) · [📄 Paper](https://arxiv.org/abs/2610.11322) · `Embodied`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Text2Sim: Agentic Physics-Based Simulation Generation with Distilled Expertise** (Xiaoyu Xiong, Tsun-Hsuan Wang, Yi-Ling Qiao, Tao Du, Minchen Li) · [📄 Paper](https://arxiv.org/abs/2609.36593) · `Agent` · `Physics`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **WorldAgent: Verification-Guided Agentic Physical World Construction** (Mengdi Wang, Yige Chen, Zejia Wu, Caoliwen Wang, Bowen Huang, Heng Zhang, Siyuan Chen, Guanxiong Chen, Lifu Wei, Qinghai Zhang, Shiying Xiong, Yin Yang, et al.) · [📄 Paper](https://arxiv.org/abs/2609.33208) · `Agent` · `Physics`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **SceneCode: Executable World Programs for Editable Indoor Scenes with Articulated Objects** (Puyi Wang, Yuhao Wang, Linjie Li, Zhengyuan Yang, Kevin Qinghong Lin, Yangguang Li, Yu Cheng) · [📄 Paper](https://arxiv.org/abs/2605.19587) · `Embodied`
+- ![NeurIPS 2024](https://img.shields.io/badge/NeurIPS-2024-7b4fb3?style=flat-square) **FactorSim: Generative Simulation via Factorized Representation** (Fan-Yun Sun, S. I. Harini, Angela Yi, Yihan Zhou, Alex Zook, Jonathan Tremblay, Logan Cross, Jiajun Wu, Nick Haber) · [📄 Paper](https://arxiv.org/abs/2409.17652)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?** (Junhao Wu, Haoyun Yang, Yixiao Huo, Alex Zhou, Yongchao Chen) · [📄 Paper](https://arxiv.org/abs/2611.41314) · `Benchmark` · `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **NeoWorld-Pro: Programming Interactive Scenes from Monocular Images for Embodied Simulation** (Yumeng He, Eachen Soong, Xiaotian Yang, Weijia Zhang, Zanwei Zhou, Junru Gong, Xiaokang Yang, Yunbo Wang) · [📄 Paper](https://arxiv.org/abs/2608.24212) · `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model** (Yitong Li, Zhen Luo, Luyang Mei, Jinchuan Zhang, Ziquan Lan, Wanyu Li, Xincheng Tang, Wenkang Hu, Lai Jiang, Zhengjie Shu, Ruigang Yang) · [📄 Paper](https://arxiv.org/abs/2612.07016)
