@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Code World Models: executable programs as worlds">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-203-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-207-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Dec%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+* [2026.12] 🔥 New: 4 agentic 4D world creation papers in Section 4: [GS-Agent](https://arxiv.org/abs/2607.21522), [DyCraft](https://arxiv.org/abs/2610.40754), [EnRealWorld](https://arxiv.org/abs/2611.36327) and [WorldSmith](https://arxiv.org/abs/2611.38609).
 * [2026.12] 🔥 New: 13 code world model papers added, mostly to Section 3, including [Gym-Anything for Robotics](https://arxiv.org/abs/2610.40565), [RoboCodeVerse](https://arxiv.org/abs/2612.10470), [DemoFoundry](https://arxiv.org/abs/2611.34671), [Real2Gym](https://arxiv.org/abs/2609.37089) and [FactorSim](https://arxiv.org/abs/2409.17652).
 * [2026.12] 🔥 New: 5 more code world model papers from the World2Code references, including [WorldScape 3.0](https://arxiv.org/abs/2612.15307), [Vidu S3](https://arxiv.org/abs/2612.05429), [Asset4D-Bench](https://arxiv.org/abs/2611.33728), [RIFT](https://arxiv.org/abs/2611.41314) and [NeoWorld-Pro](https://arxiv.org/abs/2608.24212).
 * [2026.12] 🔥 New: [World2Code](https://arxiv.org/abs/2612.41084), recovers an executable code world from a real or generated video, lets video models generate events from coarse proxies, and feeds the generated video back into inverse modeling.
@@ -306,6 +307,10 @@ LLMs and agents write simulators, simulated tasks, and articulated assets whose 
 
 Dynamic scenes whose motion and physics are specified as programs.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **WorldSmith: Unified Agentic 3D and 4D Content Creation** (Ke Gui, Ru Zhang, Saining Zhang, Weibin Yun, Henghaofan Zhang, Junhao Chen, Yuanbo Lyu, Peilin Yang, Jiarui Guo, Jiawei Weng, Hao Zhao, Huimin Lu) · [📄 Paper](https://arxiv.org/abs/2611.38609) · `Agent` · `3D`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **EnRealWorld: 4D World Creation as Agentic Engineering** (Zihan Guo, Yuanyi Song, Yuan Yuan, Zicai Cui, Chenxi Zeng, Shuai Shao, Haoyuan Li, Qihang Cao, Zunnan Xu, Dongzhan Zhou, Ming Zhou, Jianghao Lin, et al.) · [📄 Paper](https://arxiv.org/abs/2611.36327) · `Agent` · `Physics`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **DyCraft: An Agentic System for Long-Horizon 4D Scene Generation** (Jeff Tan, Hang Dai, Zeqian Long, Yanzhe Lyu, R. Kenny Jones, Shangzhe Wu, Chen Geng, Jiajun Wu) · [📄 Paper](https://arxiv.org/abs/2610.40754) · [💻 Code](https://github.com/jefftan969/dycraft) · `Agent` · `3D`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **GS-Agent: Creating 4D Physical Worlds With Generative Simulation** (Hongxin Zhang, Chunru Lin, Junyan Li, Zhou Xian, Tsun-Hsuan Wang, Chuang Gan) · [📄 Paper](https://arxiv.org/abs/2607.21522) · `Agent` · `Physics`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Code2Games: Enabling Coding Agents for Gaming World Generation** (Wei Wu, Ziyang Xu, Zeyu Zhang, Yang Zhao, Hao Tang) · [📄 Paper](https://arxiv.org/abs/2610.05033) · [💻 Code](https://github.com/AIGeeksGroup/Code2Games) · `Agent` `3D`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **SimWorlds: A Multi-Agent System for Dynamic 3D Scene Creation** (Chunjiang Liu, Xiaoyuan Wang, Haoyu Chen, Yizhou Zhao, Ming-Hsuan Yang, László A. Jeni) · [📄 Paper](https://arxiv.org/abs/2607.01766) · `Agent`
 - ![ICML 2026](https://img.shields.io/badge/ICML-2026-7b4fb3?style=flat-square) 🔥 **Code2Worlds: Empowering Coding LLMs for 4D World Generation** (Yi Zhang, Yunshuang Wang, Zeyu Zhang, Hao Tang) · [📄 Paper](https://arxiv.org/abs/2602.11757) · `Video`
