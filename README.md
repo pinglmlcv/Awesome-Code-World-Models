@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Code World Models: executable programs as worlds">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-207-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-210-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Dec%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+* [2026.12] 🔥 New: [Real2Worlds2Real](https://arxiv.org/abs/2611.31098) and [PhysEvolve](https://arxiv.org/abs/2610.34921) in Section 5, agents and VLMs that improve the executable worlds they write, and [RESET](https://arxiv.org/abs/2611.31894) in Section 1.2.
 * [2026.12] 🔥 New: 4 agentic 4D world creation papers in Section 4: [GS-Agent](https://arxiv.org/abs/2607.21522), [DyCraft](https://arxiv.org/abs/2610.40754), [EnRealWorld](https://arxiv.org/abs/2611.36327) and [WorldSmith](https://arxiv.org/abs/2611.38609).
 * [2026.12] 🔥 New: 13 code world model papers added, mostly to Section 3, including [Gym-Anything for Robotics](https://arxiv.org/abs/2610.40565), [RoboCodeVerse](https://arxiv.org/abs/2612.10470), [DemoFoundry](https://arxiv.org/abs/2611.34671), [Real2Gym](https://arxiv.org/abs/2609.37089) and [FactorSim](https://arxiv.org/abs/2409.17652).
 * [2026.12] 🔥 New: 5 more code world model papers from the World2Code references, including [WorldScape 3.0](https://arxiv.org/abs/2612.15307), [Vidu S3](https://arxiv.org/abs/2612.05429), [Asset4D-Bench](https://arxiv.org/abs/2611.33728), [RIFT](https://arxiv.org/abs/2611.41314) and [NeoWorld-Pro](https://arxiv.org/abs/2608.24212).
@@ -178,6 +179,7 @@ A program or physics simulator evolves the world state, and a video generator re
 
 An agent recovers an executable simulation or program that explains an observed video.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments** (Zheng Sun, Zhuo Li, Zhihao Li, Hengyi Sim, Ge Wang, Ziyue Zhu, Mingkai Jia, Fei Chen) · [📄 Paper](https://arxiv.org/abs/2611.31894) · `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **WorldMirror: Agentic Real-to-Sim Generation of Interactive Worlds from In-the-Wild Robot Demonstrations** (Tianling Xu, Weijie Wan, Honghao Su, Kailun Su, Junyuan Tang, Huichi Zhou, Haozheng Zhang, Qi Xiong, Ping Luo, Wenbo Ding, Tianxing Chen, Yue Chen) · [📄 Paper](https://arxiv.org/abs/2610.31834) · `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Real2Gym: Building Gyms from Videos, Bringing Skills to Robots** (Kerui Ren, Yingxiang Xu, Kaiwen Song, Linning Xu, Mu Huang, Bo Dai, Mulin Yu, Tao Lu) · [📄 Paper](https://arxiv.org/abs/2609.37089) · [💻 Code](https://github.com/real2gym/R2G_Agent) · `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Asset4D-Bench: Benchmarking Coding Agents for Editable 3D and 4D Reconstruction** (Chengyi Sun, Deyuan Liu, Lei Zhao, Jungang Li, Qi Jia) · [📄 Paper](https://arxiv.org/abs/2611.33728) · `Benchmark`
@@ -320,6 +322,8 @@ Dynamic scenes whose motion and physics are specified as programs.
 
 Agents that iteratively rewrite their own world or environment code from execution or visual feedback. General self-improving agents are covered by the lists in [Related Awesome Lists](#related-awesome-lists).
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation** (Jinzhong Gu, Jiakai Chen, Xinyi Cao, Yan Shen, Hangke Sui, Shutian Zheng, Xiang Xiao, Haoran Lu, Fan Xu, Lu Shi, Daochen Shi, Ruihua Zhang, et al.) · [📄 Paper](https://arxiv.org/abs/2611.31098) · `Agent` · `Embodied`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **PhysEvolve: Verifier-grounded Self-evolution for Physical Reasoning with Executable Worlds** (Jinyuan Hu, Yilei Jiang, Chen Tang, Minghong Cai, Xinran Liu, Xiangyu Yue) · [📄 Paper](https://arxiv.org/abs/2610.34921) · [💻 Code](https://github.com/yelonhu/PhysEvolve) · `Physics`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models** (Jingyu Hu, Haoxuan Cao, Zeyu Zhang, Mingju Gao, Hao Tang) · [📄 Paper](https://arxiv.org/abs/2611.40749) · [💻 Code](https://github.com/AIGeeksGroup/Code2RSI) · `3D` `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation** (Cheng Chen, Yi Tan, Tianrun Chen, Qi Guo, Xinyao Liao, Deyi Ji, Qi Zhu, Lanyun Zhu, Keyu Wen, Zhenshan Tan, Guosheng Lin, Fayao Liu) · [📄 Paper](https://arxiv.org/abs/2611.38151) · `Video`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Self-Evolving Coding Agents: From Digital Programs to Physical-World Intelligence** (Hongcheng Gao, Jingjing Zhou, Zelin Zheng, Shijia Ge, Jay Zhu, Yazhe Wang, Jianshu Zeng, Xuan Shangguan, Di Wu, Lingyu He, Zhiqi Jia, Sihang Wu, et al.) · [📄 Paper](https://arxiv.org/abs/2609.35432) · `Agent`
