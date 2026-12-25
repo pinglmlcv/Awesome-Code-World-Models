@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Code World Models: executable programs as worlds">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-184-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-185-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Dec%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+* [2026.12] 🔥 New: [World2Code](https://arxiv.org/abs/2612.41084), recovers an executable code world from a real or generated video, lets video models generate events from coarse proxies, and feeds the generated video back into inverse modeling.
 * [2026.12] 🔥 New: 15 code world model papers added to Sections 1.2 and 2, including [PatchWorld](https://arxiv.org/abs/2605.30880), [Schema](https://arxiv.org/abs/2609.39140), [EMPIRIC](https://arxiv.org/abs/2609.35047), [Web World Models](https://arxiv.org/abs/2512.23676) and [VideoCoS](https://arxiv.org/abs/2611.35375).
 * [2026.12] 🔥 New: 6 papers in which agents rebuild videos as animated scene programs to edit, reconstruct or benchmark them, including [ProxyEditor](https://arxiv.org/abs/2612.10888), [MAVE](https://arxiv.org/abs/2611.22464), [CineRecon](https://arxiv.org/abs/2610.16577), [Film2World](https://arxiv.org/abs/2612.16144) and [VEDIT-Bench](https://arxiv.org/abs/2611.38660).
 * [2026.12] 🔥 New: [Video Editing is a Coding Problem](https://arxiv.org/abs/2612.39604), coding agents lift a video into a 3D scene program, edit and simulate it in code, and a video model renders the result.
@@ -171,6 +172,7 @@ A program or physics simulator evolves the world state, and a video generator re
 
 An agent recovers an executable simulation or program that explains an observed video.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **World2Code: Rethinking the Role of Video Diffusion in Code World Models** (Xuechen Wang, Yangguang Zhang, Yanming Yang, Bingshan Hu, Wenguan Wang, Weiwei Xu, Chi Zhang) · [📄 Paper](https://arxiv.org/abs/2612.41084) · `Agent` · `Physics`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **VideoCoS: When Do Executable World States Help Video Reasoning and Generation?** (Shoubin Yu, Daeun Lee, Zun Wang, Han Lin, Yue Zhang, Mohit Bansal) · [📄 Paper](https://arxiv.org/abs/2611.35375) · [💻 Code](https://github.com/Yui010206/VideoCoS-code) · `Agent`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning** (Yijiang Liu, Jie Fan, Takehiko Nagakura) · [📄 Paper](https://arxiv.org/abs/2612.16144) · `3D`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **AVCodeEdit: Benchmarking Coding Agents on Audio-Video Editing** (Zhenghan Chen, Zekai Shao, Leting Cheng, Xin Lin, Siming Chen) · [📄 Paper](https://arxiv.org/abs/2611.41298) · `Benchmark`
