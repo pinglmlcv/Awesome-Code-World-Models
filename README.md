@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Code World Models: executable programs as worlds">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-185-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-190-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Dec%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+* [2026.12] 🔥 New: 5 more code world model papers from the World2Code references, including [WorldScape 3.0](https://arxiv.org/abs/2612.15307), [Vidu S3](https://arxiv.org/abs/2612.05429), [Asset4D-Bench](https://arxiv.org/abs/2611.33728), [RIFT](https://arxiv.org/abs/2611.41314) and [NeoWorld-Pro](https://arxiv.org/abs/2608.24212).
 * [2026.12] 🔥 New: [World2Code](https://arxiv.org/abs/2612.41084), recovers an executable code world from a real or generated video, lets video models generate events from coarse proxies, and feeds the generated video back into inverse modeling.
 * [2026.12] 🔥 New: 15 code world model papers added to Sections 1.2 and 2, including [PatchWorld](https://arxiv.org/abs/2605.30880), [Schema](https://arxiv.org/abs/2609.39140), [EMPIRIC](https://arxiv.org/abs/2609.35047), [Web World Models](https://arxiv.org/abs/2512.23676) and [VideoCoS](https://arxiv.org/abs/2611.35375).
 * [2026.12] 🔥 New: 6 papers in which agents rebuild videos as animated scene programs to edit, reconstruct or benchmark them, including [ProxyEditor](https://arxiv.org/abs/2612.10888), [MAVE](https://arxiv.org/abs/2611.22464), [CineRecon](https://arxiv.org/abs/2610.16577), [Film2World](https://arxiv.org/abs/2612.16144) and [VEDIT-Bench](https://arxiv.org/abs/2611.38660).
@@ -95,6 +96,8 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 A program or physics simulator evolves the world state, and a video generator renders it.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction** (Jianjie Fang, Xin Zhang, Peizhi Tang, Zhiheng Zheng, Zhaolu Wang, Ziyou Wang, Liangwei Qin, Lizhi Sun, Rongze Tang, Yuhao Shi, Jiacheng Xu, Xuyuan Liu, et al.) · [📄 Paper](https://arxiv.org/abs/2612.15307) · `Agent` · `3D`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming** (Jintao Zhang, Kai Jiang, Jintao Chen, Deyuan Liu, Yaole Wang, Xu Wang, Jungang Li, Zinan Guo, Qi Jia, Kunyan Dai, Xiaohang Wang, Yangshuai Liu, et al.) · [📄 Paper](https://arxiv.org/abs/2612.05429) · [💻 Code](https://github.com/shengshu-ai/Vidu-S3) · `Agent`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies** (Yuanhong Zheng) · [📄 Paper](https://arxiv.org/abs/2612.10888) · [💻 Code](https://github.com/Yuanhong-Zheng/proxyeditor) · `Agent` · `Physics`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs** (Zhengxuan Wei, Hanzhuo Huang, Xinghui Li, Xu Guo, Xunzhi Xiang, Zixuan Duan, Yucheng Wang, Qi Fan) · [📄 Paper](https://arxiv.org/abs/2612.39604) · `Agent` · `Physics`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Film World Model: Films as Observations of Executable Worlds** (Jialong Zuo, Haotong Zuo, Yongtai Deng, Akide Liu, Ziyun Dai, Chen Li, Yujie Wei, Quanhao Li, Yuchen Zhong, Jiyuan Xia, Nong Sang, Chenwei Xie, et al.) · [📄 Paper](https://arxiv.org/abs/2612.24488) · `3D`
@@ -172,6 +175,7 @@ A program or physics simulator evolves the world state, and a video generator re
 
 An agent recovers an executable simulation or program that explains an observed video.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Asset4D-Bench: Benchmarking Coding Agents for Editable 3D and 4D Reconstruction** (Chengyi Sun, Deyuan Liu, Lei Zhao, Jungang Li, Qi Jia) · [📄 Paper](https://arxiv.org/abs/2611.33728) · `Benchmark`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **World2Code: Rethinking the Role of Video Diffusion in Code World Models** (Xuechen Wang, Yangguang Zhang, Yanming Yang, Bingshan Hu, Wenguan Wang, Weiwei Xu, Chi Zhang) · [📄 Paper](https://arxiv.org/abs/2612.41084) · `Agent` · `Physics`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **VideoCoS: When Do Executable World States Help Video Reasoning and Generation?** (Shoubin Yu, Daeun Lee, Zun Wang, Han Lin, Yue Zhang, Mohit Bansal) · [📄 Paper](https://arxiv.org/abs/2611.35375) · [💻 Code](https://github.com/Yui010206/VideoCoS-code) · `Agent`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning** (Yijiang Liu, Jie Fan, Takehiko Nagakura) · [📄 Paper](https://arxiv.org/abs/2612.16144) · `3D`
@@ -269,6 +273,8 @@ The model writes the transition function or domain model (Python, PDDL, probabil
 
 LLMs and agents write simulators, simulated tasks, and articulated assets whose dynamics are defined in code.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?** (Junhao Wu, Haoyun Yang, Yixiao Huo, Alex Zhou, Yongchao Chen) · [📄 Paper](https://arxiv.org/abs/2611.41314) · `Benchmark` · `Embodied`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **NeoWorld-Pro: Programming Interactive Scenes from Monocular Images for Embodied Simulation** (Yumeng He, Eachen Soong, Xiaotian Yang, Weijia Zhang, Zanwei Zhou, Junru Gong, Xiaokang Yang, Yunbo Wang) · [📄 Paper](https://arxiv.org/abs/2608.24212) · `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model** (Yitong Li, Zhen Luo, Luyang Mei, Jinchuan Zhang, Ziquan Lan, Wanyu Li, Xincheng Tang, Wenkang Hu, Lai Jiang, Zhengjie Shu, Ruigang Yang) · [📄 Paper](https://arxiv.org/abs/2612.07016)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Programmatic Discovery of Physical Dynamics** (Dennis G. Wilson, Robert Tjarko Lange, Aravinth Kulanthaivelu, Stefania Druga) · [📄 Paper](https://arxiv.org/abs/2612.11280) · `Agent` · `Physics`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Code2Worlds-2: Physically Plausible Agent Harness for Embodied World Simulation** (Haoyu Zhang, Siming Li, Zeyu Zhang, Yi Zhang, Tat-Seng Chua, Hao Tang) · [📄 Paper](https://arxiv.org/abs/2610.17651) · [💻 Code](https://github.com/AIGeeksGroup/Code2Worlds-2) · `Agent` `3D` `Embodied`
@@ -347,6 +353,7 @@ Influential work that uses code for rewards, static scenes, layouts, or one-off 
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **GenClaw: Code-Driven Agentic Image Generation** (Junyan Ye, Jun He, Zilong Huang, Dongzhi Jiang, Xuan Yang, Rui Chen, Weijia Li) · [📄 Paper](https://arxiv.org/abs/2605.30248) · [💻 Code](https://github.com/yejy53/GenClaw)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **Code2Object: Benchmarking and Harnessing Agentic 3D Code Generation** (Qinfeng Xiao, Chenhan Jiang, Wenyi Li, Xinyuan Zhang, Bo Yang, Kit-lun Yick, Yirui Guan, Lifu Wang, Xiaoxue Chen, Song Tang, Jiaxin Lin, Rui Chen) · [📄 Paper](https://arxiv.org/abs/2612.39734)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines** (Chentao Cao, Zhanke Zhou, Sangni Duan, Bo Han, Hang Li) · [📄 Paper](https://arxiv.org/abs/2611.11344) · [💻 Code](https://github.com/tmlr-group/Spatial-Harness)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **Recursive Code World Models: Building Complex Worlds through Recursive Scene Programs** (Zhiqi Li, Yuxuan Liao, Bo Zhu) · [📄 Paper](https://arxiv.org/abs/2609.11499) · [💻 Code](https://github.com/ZhiqiLi-CG/RecursiveCWM_code)
 
 ## Related Awesome Lists
 
