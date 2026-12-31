@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Code World Models: executable programs as worlds">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-216-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-217-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Dec%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+* [2026.12] 🔥 New: [VividWorld](https://arxiv.org/abs/2612.46643) in Section 4: agents build explorable 3D worlds whose geometry, rigs and looping keyframed motion are all Blender scripts.
 * [2026.12] 🔥 New: [Reelvolve](https://arxiv.org/abs/2612.45391) in Section 5: code-video agents evolve the production programs that stage 3D proxy scenes for video models.
 * [2026.12] 🔥 New: [Evo4D](https://arxiv.org/abs/2612.45392), [CodeVFX](https://arxiv.org/abs/2612.44984) and [Polyphony](https://arxiv.org/abs/2612.42579) in Section 1.1, [CineCodeBench](https://arxiv.org/abs/2612.44383) in Section 1.3, and [WorldClaw 2.0](https://arxiv.org/abs/2612.43629) in Section 4.
 * [2026.12] 🔥 New: [Real2Worlds2Real](https://arxiv.org/abs/2611.31098) and [PhysEvolve](https://arxiv.org/abs/2610.34921) in Section 5, agents and VLMs that improve the executable worlds they write, and [RESET](https://arxiv.org/abs/2611.31894) in Section 1.2.
@@ -315,6 +316,7 @@ LLMs and agents write simulators, simulated tasks, and articulated assets whose 
 
 Dynamic scenes whose motion and physics are specified as programs.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds** (Zhengyuan Lin, Xiaojie Xu, Zhen Li, Yufei Zheng, Runyi Li, Yonghao Yu, Gongxuan Wang, Zian Meng, Yuanyang Yin, Chuanhao Li, Kaipeng Zhang) · [📄 Paper](https://arxiv.org/abs/2612.46643) · `Agent` · `3D`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **WorldClaw 2.0: Agentic Generation of Interactive 3D Worlds** (Jinpeng Li, Yuxin Wen, Keyang Ye, Hanze Jia, Yang Li, Chunchao Guo, Yonglong Tian) · [📄 Paper](https://arxiv.org/abs/2612.43629) · `Agent` · `Physics`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **WorldSmith: Unified Agentic 3D and 4D Content Creation** (Ke Gui, Ru Zhang, Saining Zhang, Weibin Yun, Henghaofan Zhang, Junhao Chen, Yuanbo Lyu, Peilin Yang, Jiarui Guo, Jiawei Weng, Hao Zhao, Huimin Lu) · [📄 Paper](https://arxiv.org/abs/2611.38609) · `Agent` · `3D`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **EnRealWorld: 4D World Creation as Agentic Engineering** (Zihan Guo, Yuanyi Song, Yuan Yuan, Zicai Cui, Chenxi Zeng, Shuai Shao, Haoyuan Li, Qihang Cao, Zunnan Xu, Dongzhan Zhou, Ming Zhou, Jianghao Lin, et al.) · [📄 Paper](https://arxiv.org/abs/2611.36327) · `Agent` · `Physics`
