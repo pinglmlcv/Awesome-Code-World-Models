@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Code World Models: executable programs as worlds">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-218-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-219-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Dec%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+* [2026.12] 🔥 New: [CodeDrive](https://arxiv.org/abs/2612.48247) in Section 1.2: real driving logs are lifted into executable 3D scene code, edited for counterfactuals, and rendered by a generative world model.
 * [2026.12] 🔥 New: [PixelWorld](https://arxiv.org/abs/2612.47147) in Section 1.3: an LLM writes one Python program that computes scene dynamics and outputs the RGB frames directly, with no physics engine, 3D renderer or diffusion model.
 * [2026.12] 🔥 New: [VividWorld](https://arxiv.org/abs/2612.46643) in Section 4: agents build explorable 3D worlds whose geometry, rigs and looping keyframed motion are all Blender scripts.
 * [2026.12] 🔥 New: [Reelvolve](https://arxiv.org/abs/2612.45391) in Section 5: code-video agents evolve the production programs that stage 3D proxy scenes for video models.
@@ -186,6 +187,7 @@ A program or physics simulator evolves the world state, and a video generator re
 
 An agent recovers an executable simulation or program that explains an observed video.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **CodeDrive: An Agentic Code World Model for Autonomous Driving** (Zengmao Wang, Wei Gao, Shuhan Sheng, Kaicheng Zhang, Run Wang, Qian Zhang, Guoli Wang) · [📄 Paper](https://arxiv.org/abs/2612.48247) · `Agent` · `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments** (Zheng Sun, Zhuo Li, Zhihao Li, Hengyi Sim, Ge Wang, Ziyue Zhu, Mingkai Jia, Fei Chen) · [📄 Paper](https://arxiv.org/abs/2611.31894) · `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **WorldMirror: Agentic Real-to-Sim Generation of Interactive Worlds from In-the-Wild Robot Demonstrations** (Tianling Xu, Weijie Wan, Honghao Su, Kailun Su, Junyuan Tang, Huichi Zhou, Haozheng Zhang, Qi Xiong, Ping Luo, Wenbo Ding, Tianxing Chen, Yue Chen) · [📄 Paper](https://arxiv.org/abs/2610.31834) · `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Real2Gym: Building Gyms from Videos, Bringing Skills to Robots** (Kerui Ren, Yingxiang Xu, Kaiwen Song, Linning Xu, Mu Huang, Bo Dai, Mulin Yu, Tao Lu) · [📄 Paper](https://arxiv.org/abs/2609.37089) · [💻 Code](https://github.com/real2gym/R2G_Agent) · `Embodied`
