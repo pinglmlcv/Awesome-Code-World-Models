@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Code World Models: executable programs as worlds">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-219-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-220-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Dec%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,8 +21,9 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+* [2026.12] 🔥 New: [StageDraft](https://arxiv.org/abs/2612.49567) in Section 1.1: an LLM writes a time-parameterized 2D drawing program draw(t) with three stage descriptions, and the rendered draft, with contour detail raised where a stage is hard to see, guides a frozen video generator.
 * [2026.12] 🔥 New: [CodeDrive](https://arxiv.org/abs/2612.48247) in Section 1.2: real driving logs are lifted into executable 3D scene code, edited for counterfactuals, and rendered by a generative world model.
-* [2026.12] 🔥 New: [PixelWorld](https://arxiv.org/abs/2612.47147) in Section 1.3: an LLM writes one Python program that computes scene dynamics and outputs the RGB frames directly, with no physics engine, 3D renderer or diffusion model.
+* [2026.12] 🔥 New: [PixelWorld](https://arxiv.org/abs/2612.47147) in Section 1.3: an LLM writes Python that computes the scene dynamics and outputs raw RGB frames itself, with no physics engine, 3D renderer or video model, evaluated with 14 LLMs on 9 physical video, embodied video and image benchmarks.
 * [2026.12] 🔥 New: [VividWorld](https://arxiv.org/abs/2612.46643) in Section 4: agents build explorable 3D worlds whose geometry, rigs and looping keyframed motion are all Blender scripts.
 * [2026.12] 🔥 New: [Reelvolve](https://arxiv.org/abs/2612.45391) in Section 5: code-video agents evolve the production programs that stage 3D proxy scenes for video models.
 * [2026.12] 🔥 New: [Evo4D](https://arxiv.org/abs/2612.45392), [CodeVFX](https://arxiv.org/abs/2612.44984) and [Polyphony](https://arxiv.org/abs/2612.42579) in Section 1.1, [CineCodeBench](https://arxiv.org/abs/2612.44383) in Section 1.3, and [WorldClaw 2.0](https://arxiv.org/abs/2612.43629) in Section 4.
@@ -104,6 +105,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 A program or physics simulator evolves the world state, and a video generator renders it.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **StageDraft: A Stage-Wise Planning-Guided 2D Drafting Framework for Physical Video Generation** (Shuhuai Wang, Jingtong Zhao, Jiang Liu, Han Fang, Zhiyu Lin, Ruizhi Chen, Hao Sun) · [📄 Paper](https://arxiv.org/abs/2612.49567) · [💻 Code](https://github.com/Wang-Shuhuai/StageDraft) · `Agent` · `Physics`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation** (Shangzhe Di, Zeren Jiang, Junyu Xie, Dima Damen, Andrew Zisserman, Chuhan Zhang, Tengda Han) · [📄 Paper](https://arxiv.org/abs/2612.45392) · `Agent` · `Benchmark`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **CodeVFX: Programmable Proxies for Controllable and Editable Visual Effects** (Yuxuan Zhang, Dongxia Liu, Jiaming Liu, Liwei Wang) · [📄 Paper](https://arxiv.org/abs/2612.44984) · `Agent`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Beyond Code or Pixels: Spatiotemporal Orchestration for Controllable Long-Form Video Generation** (Yihui Qu, Liming Tan, Ye Chen, Feifei Li, Feng Gu, XiaoYi Joye Mao, Dongjin Zhang, Bingbing Ni) · [📄 Paper](https://arxiv.org/abs/2612.42579) · `Agent`
@@ -218,7 +220,7 @@ An agent recovers an executable simulation or program that explains an observed 
 
 An agent writes animation or scene code whose execution produces the video.
 
-- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **PixelWorld: Physically Consistent Video Generation with Pixel Programming** (Siyuan Ma, Ruotian Peng, Yuntian Wang, YuAn Wang, Yu Qi, Wenqian Zhang, Feiyang Liu, Cheng Ye, Yixuan Ye, Yatian Pang, Siyuan Wang, Zhen Liu, et al.) · [📄 Paper](https://arxiv.org/abs/2612.47147) · `Agent` · `Physics` · `Benchmark`
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **PixelWorld: Physically Consistent Video Generation with Pixel Programming** (Siyuan Ma, Ruotian Peng, Yuntian Wang, YuAn Wang, Yu Qi, Wenqian Zhang, Feiyang Liu, Cheng Ye, Yixuan Ye, Yatian Pang, Siyuan Wang, Zhen Liu, et al.) · [📄 Paper](https://arxiv.org/abs/2612.47147) · `Agent` · `Physics`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **CineCodeBench: A Fine-Grained, Checklist-Grounded Benchmark for Programmatic Video Recreation and Controlled Adaptation** (Xingyang He, Pengyu Wang, Changtai Zhu, Jie Liu, Pengfei Wang, Jijun Cheng, Jie Liu, Xipeng Qiu) · [📄 Paper](https://arxiv.org/abs/2612.44383) · [💻 Code](https://github.com/hxyyyds/CineCodeBench) · `Agent` · `Benchmark`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **FrontierVideo: Benchmarking Coding Agents for Professional Video Production** (Tianfu Wang, Yin Wu, Yuan Feng, Haowen Yang, Yi Zhan, Zhezheng Hao, et al.) · [📄 Paper](https://arxiv.org/abs/2611.39988) · [💻 Code](https://github.com/FrontierVideo/FrontierVideo) · `Agent` `Benchmark`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **VibeVideoAgent: Closing the Perceptual Loop for Code-Driven Video Generation** (Xuanyu Zheng, Luoyuan Zhang, Yancheng Long, Haoyang Xu, Muxi Diao, Yuzhe Chen, Kaiyu Jiang, Bin Wen, Tingting Gao) · [📄 Paper](https://arxiv.org/abs/2611.34237) · `Agent`
